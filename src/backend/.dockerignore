@@ -1,0 +1,21 @@
+# ビルドコンテキストから除外するファイル
+.git
+.gitignore
+README.md
+.pytest_cache
+.coverage
+.nyc_output
+.env
+.venv
+env/
+venv/
+.DS_Store
+*.pyc
+__pycache__/
+.mypy_cache
+.idea/
+.vscode/
+*.log
+tests/
+doc/
+.github/

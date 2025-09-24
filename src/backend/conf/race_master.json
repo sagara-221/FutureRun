@@ -1,0 +1,5095 @@
+{
+  "kyoto_marathon_2026": {
+    "race_name": "京都マラソン2026",
+    "race_date": "2026-02-15",
+    "start_time": "09:00",
+    "description": "西京極をスタートし平安神宮前でフィニッシュ。嵐山・渡月橋や鴨川、世界文化遺産付近を巡るため景観が非常に豊か。緩やかなアップダウンと折返しが多く、観光名所を味わいながら走れる都市型コース",
+    "gpx_url": "https://storage.googleapis.com/future-run-bucket-cloudstorage/conf/gpx/kyoto_marathon_2026.gpx",
+    "total_distance": 42.195,
+    "interval_km": 0.5,
+    "course_points": [
+      {
+        "distance_km": 0.0,
+        "description": "たけびしスタジアム京都前がスタート地点。左手にスタジアム、右手に公園の緑が広がる。大勢のランナーが京の都へ向けて一斉に駆け出す、熱気あふれる幕開けです。",
+        "latitude": 34.99352,
+        "longitude": 135.71349,
+        "elevation": 26.6,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 0.5,
+        "description": "スタート直後、西京極総合運動公園内を東へ直進する平坦な区間です。左手にたけびしスタジアム、右手に公園の緑地が広がり、まだランナー集団が密集しています。",
+        "latitude": 34.99629,
+        "longitude": 135.71655,
+        "elevation": 27.3,
+        "elevation_change": 0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 1.0,
+        "description": "スタート直後の五条通を東進する平坦な幹線道路。まだ集団の混雑が続く地点で、沿道には商業施設や住宅が並びます。右手に店舗、左手にも建物が続く市街地です。",
+        "latitude": 34.99812,
+        "longitude": 135.71978,
+        "elevation": 22.7,
+        "elevation_change": -4.6,
+        "aid": []
+      },
+      {
+        "distance_km": 1.5,
+        "description": "西京極総合運動公園の南東、葛野大路通へ向かう平坦な直線。左手に公園の緑、右手にテニスコートが見え、スタート直後のランナーが密集する区間です。",
+        "latitude": 35.00268,
+        "longitude": 135.71968,
+        "elevation": 29.1,
+        "elevation_change": 6.4,
+        "aid": []
+      },
+      {
+        "distance_km": 2.0,
+        "description": "西大路通を北上する直線区間。右手に阪急西院駅があり、沿道には商業施設や商店街が広がる市街地です。多くの応援がランナーを後押しします。",
+        "latitude": 35.00364,
+        "longitude": 135.71528,
+        "elevation": 27.0,
+        "elevation_change": -2.1,
+        "aid": []
+      },
+      {
+        "distance_km": 2.5,
+        "description": "2.5km地点は、西大路通を北上する平坦な直線区間です。スタート直後の混雑が続く中、右手に商店、左手に住宅やマンションが並ぶ市街地で、沿道の応援も増え始めます。",
+        "latitude": 35.0037,
+        "longitude": 135.70979,
+        "elevation": 28.7,
+        "elevation_change": 1.7,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 3.0,
+        "description": "五条通を東進する平坦な直線区間。左手に西京極総合運動公園の敷地が広がり、ランナー集団が密集しています。序盤のペース配分を意識する地点です。",
+        "latitude": 35.00351,
+        "longitude": 135.70448,
+        "elevation": 30.2,
+        "elevation_change": 1.5,
+        "aid": []
+      },
+      {
+        "distance_km": 3.5,
+        "description": "西大路通を北上中。西大路丸太町交差点を過ぎ、左手に京都府立体育館（島津アリーナ京都）が見える平坦な区間です。沿道からの応援も増え始めます。",
+        "latitude": 35.00326,
+        "longitude": 135.69905,
+        "elevation": 28.4,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 4.0,
+        "description": "河原町御池交差点を過ぎ、鴨川御池大橋へ。鴨川を渡り始める地点で、左右に鴨川の雄大な景色が広がります。緩やかな上り坂です。",
+        "latitude": 35.00223,
+        "longitude": 135.69362,
+        "elevation": 29.8,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 4.5,
+        "description": "嵐山公園（亀山地区）の北西端。右手に雄大な大堰川、左手に豊かな緑が広がる景観の良い地点です。緩やかなカーブを曲がり、広沢池方面へ向かいます。",
+        "latitude": 35.00376,
+        "longitude": 135.69033,
+        "elevation": 30.6,
+        "elevation_change": 0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 5.0,
+        "description": "桂川沿いを北上。左手に嵐山公園（亀山地区）の入り口、右手に雄大な桂川と渡月橋が見える景観の良い区間です。観光客も多く、賑わいを感じられます。",
+        "latitude": 35.00811,
+        "longitude": 135.69038,
+        "elevation": 28.4,
+        "elevation_change": -2.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 5.5,
+        "description": "河原町通を北上する平坦な直線区間。左手には鴨川沿いの建物、右手には商店やオフィスビルが並びます。都市の活気を感じながら、多くの応援の中を進みます。",
+        "latitude": 35.01171,
+        "longitude": 135.6875,
+        "elevation": 33.3,
+        "elevation_change": 4.9,
+        "aid": []
+      },
+      {
+        "distance_km": 6.0,
+        "description": "渡月橋を渡り終え、左手に嵐山公園（中之島地区）と桂川、右手に土産物店が並び始める緩やかなカーブ。嵐山の風情を感じながら進む区間です。",
+        "latitude": 35.01399,
+        "longitude": 135.68274,
+        "elevation": 36.0,
+        "elevation_change": 2.7,
+        "aid": []
+      },
+      {
+        "distance_km": 6.5,
+        "description": "広沢池の南側を走る、のどかな田園風景が広がる区間です。左手に広沢池、遠くに嵐山の山々を望む、比較的平坦な道が続きます。",
+        "latitude": 35.01619,
+        "longitude": 135.67917,
+        "elevation": 44.6,
+        "elevation_change": 8.6,
+        "aid": []
+      },
+      {
+        "distance_km": 7.0,
+        "description": "広沢池の南側を走る区間。左手に広沢池ののどかな風景が広がり、周囲は田園風景と住宅地が混在。緩やかなアップダウンがあり、景色を楽しみながら走れます。",
+        "latitude": 35.02046,
+        "longitude": 135.67763,
+        "elevation": 48.3,
+        "elevation_change": 3.7,
+        "aid": []
+      },
+      {
+        "distance_km": 7.5,
+        "description": "賀茂川沿いの平坦な区間。左手に賀茂川の清流と東山、右手に京都市街地を望みます。荒神橋が近づき、次の丸太町通への右折に備える地点です。",
+        "latitude": 35.0238,
+        "longitude": 135.67765,
+        "elevation": 51.6,
+        "elevation_change": 3.3,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 8.0,
+        "description": "左手に広沢池が広がり、きぬかけの路へ向かう緩やかな上り坂の始まりです。美しい自然景観の中、ここから少しずつ標高を上げていく区間です。",
+        "latitude": 35.0247,
+        "longitude": 135.68274,
+        "elevation": 44.7,
+        "elevation_change": -6.9,
+        "aid": []
+      },
+      {
+        "distance_km": 8.5,
+        "description": "広沢池の南東角付近。左手に広沢池の美しい水面が広がり、嵐山を背に自然豊かな景観を楽しめます。比較的平坦で走りやすい区間です。",
+        "latitude": 35.02574,
+        "longitude": 135.68796,
+        "elevation": 41.7,
+        "elevation_change": -3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 9.0,
+        "description": "広沢池の南側を東へ進む、風光明媚な平坦区間です。左手に広沢池、右手に嵯峨野高校が見え、自然豊かな風景が広がります。",
+        "latitude": 35.02566,
+        "longitude": 135.6932,
+        "elevation": 49.9,
+        "elevation_change": 8.2,
+        "aid": []
+      },
+      {
+        "distance_km": 9.5,
+        "description": "広沢池の南側、丸太町通りを東進。左手に広沢池の美しい水面、右手に田園風景が広がる平坦な直線区間です。自然豊かな景色が楽しめます。",
+        "latitude": 35.02678,
+        "longitude": 135.69784,
+        "elevation": 63.8,
+        "elevation_change": 13.9,
+        "aid": []
+      },
+      {
+        "distance_km": 10.0,
+        "description": "広沢池の南側を西進。左手に広大な広沢池、右手に嵯峨野ののどかな田園風景が広がる平坦な直線区間。遠くの山々を望む景観です。",
+        "latitude": 35.02732,
+        "longitude": 135.70242,
+        "elevation": 79.3,
+        "elevation_change": 15.5,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 10.5,
+        "description": "10.5km地点は、左手に広沢池の雄大な景色が広がる、田園風景の中を走る平坦な区間です。嵐山を過ぎ、少し落ち着いた雰囲気でリフレッシュできるでしょう。",
+        "latitude": 35.02838,
+        "longitude": 135.70767,
+        "elevation": 67.8,
+        "elevation_change": -11.5,
+        "aid": []
+      },
+      {
+        "distance_km": 11.0,
+        "description": "広沢池の北岸を東進。左手に広沢池、右手に嵯峨野の田園風景が広がる、見晴らしの良い平坦な区間です。自然豊かな景色がランナーを癒します。",
+        "latitude": 35.02802,
+        "longitude": 135.7128,
+        "elevation": 76.3,
+        "elevation_change": 8.5,
+        "aid": []
+      },
+      {
+        "distance_km": 11.5,
+        "description": "11.5km地点 - 標高75.4m",
+        "latitude": 35.02997,
+        "longitude": 135.7167,
+        "elevation": 75.4,
+        "elevation_change": -0.9,
+        "aid": []
+      },
+      {
+        "distance_km": 12.0,
+        "description": "広沢池の南側を西へ進む区間です。左手に広沢池の美しい水面、右手に嵯峨野の田園風景が広がる、風光明媚で比較的平坦な道が続きます。",
+        "latitude": 35.0325,
+        "longitude": 135.71972,
+        "elevation": 81.2,
+        "elevation_change": 5.8,
+        "aid": []
+      },
+      {
+        "distance_km": 12.5,
+        "description": "きぬかけの路を東進。左手に平野神社、右手に緑豊かな景観が広がり、世界遺産エリアの緩やかなアップダウンが続く区間です。歴史的な趣を感じながら走れます。",
+        "latitude": 35.03446,
+        "longitude": 135.72443,
+        "elevation": 88.3,
+        "elevation_change": 7.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 13.0,
+        "description": "西大路通を北上。左手に桜で有名な平野神社が見え、まもなく北大路通との交差点です。比較的平坦で走りやすい区間が続きます。",
+        "latitude": 35.03297,
+        "longitude": 135.72787,
+        "elevation": 76.3,
+        "elevation_change": -12.0,
+        "aid": []
+      },
+      {
+        "distance_km": 13.5,
+        "description": "西大路通から北大路通へ右折し、東へ進む区間です。左手に立命館大学衣笠キャンパス、右手に住宅街が広がる比較的平坦な道。コースの約1/3を過ぎ、ペースを維持しやすい地点です。",
+        "latitude": 35.0324,
+        "longitude": 135.7314,
+        "elevation": 74.4,
+        "elevation_change": -1.9,
+        "aid": []
+      },
+      {
+        "distance_km": 14.0,
+        "description": "14.0km地点は「きぬかけの路」の緩やかな上り坂。左手に仁和寺の広大な敷地、右手に龍安寺への道が続く。世界遺産に囲まれた景観の良い区間です。",
+        "latitude": 35.03678,
+        "longitude": 135.73256,
+        "elevation": 85.2,
+        "elevation_change": 10.8,
+        "aid": []
+      },
+      {
+        "distance_km": 14.5,
+        "description": "きぬかけの路を終え、金閣寺道交差点へ向かう平坦な道。左手に平野神社、右手に商店や住宅が並びます。観光地から生活感のあるエリアへ移り変わる地点です。",
+        "latitude": 35.04047,
+        "longitude": 135.73473,
+        "elevation": 93.9,
+        "elevation_change": 8.7,
+        "aid": []
+      },
+      {
+        "distance_km": 15.0,
+        "description": "「きぬかけの路」の緩やかな上り坂が続く区間です。左手に平野神社の鳥居が見え、歴史的な景観の中を進みます。道幅がやや狭くなるので注意が必要です。",
+        "latitude": 35.04109,
+        "longitude": 135.74009,
+        "elevation": 90.7,
+        "elevation_change": -3.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 15.5,
+        "description": "上賀茂橋を渡り終え、賀茂川沿いの道へ入る直前。左手に賀茂川の雄大な景色が広がり、開放感のある区間です。橋を渡り終えたばかりで、ペースを上げやすいでしょう。",
+        "latitude": 35.04396,
+        "longitude": 135.74231,
+        "elevation": 87.7,
+        "elevation_change": -3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 16.0,
+        "description": "堀川北大路交差点を東へ。左手に大徳寺の広大な塀が続く、平坦な直線区間です。歴史ある風景の中、ペースを維持しやすいでしょう。",
+        "latitude": 35.04745,
+        "longitude": 135.74419,
+        "elevation": 87.8,
+        "elevation_change": 0.1,
+        "aid": []
+      },
+      {
+        "distance_km": 16.5,
+        "description": "賀茂川河川敷から上賀茂橋へ上がり、東岸へ渡る地点です。緩やかな上り坂で、橋上からは賀茂川の雄大な景色が広がり、左手には上賀茂神社の一の鳥居が見え始めます。",
+        "latitude": 35.05186,
+        "longitude": 135.74411,
+        "elevation": 95.8,
+        "elevation_change": 8.0,
+        "aid": []
+      },
+      {
+        "distance_km": 17.0,
+        "description": "17.0km地点 - 標高93.0m",
+        "latitude": 35.05645,
+        "longitude": 135.74402,
+        "elevation": 93.0,
+        "elevation_change": -2.8,
+        "aid": []
+      },
+      {
+        "distance_km": 17.5,
+        "description": "賀茂川東岸を北上する平坦な直線コース。左手に上賀茂橋、その奥に西賀茂の山並み、右手に上賀茂神社の森が見え始め、歴史ある景観の中を走ります。",
+        "latitude": 35.05694,
+        "longitude": 135.74883,
+        "elevation": 89.0,
+        "elevation_change": -4.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 18.0,
+        "description": "18.0km地点 - 標高85.0m",
+        "latitude": 35.05991,
+        "longitude": 135.74921,
+        "elevation": 85.0,
+        "elevation_change": -4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 18.5,
+        "description": "広沢池の南側を東へ進む区間です。左手に広沢池の美しい風景が広がり、自然豊かな景色を楽しめます。道幅はやや狭めなので、周囲に注意して走りましょう。",
+        "latitude": 35.06382,
+        "longitude": 135.74696,
+        "elevation": 91.4,
+        "elevation_change": 6.4,
+        "aid": []
+      },
+      {
+        "distance_km": 19.0,
+        "description": "19.0km地点は賀茂川（鴨川）西岸の加茂街道。右手に賀茂川の開放的な景色、左手には京都府立植物園の壁が続く平坦な直線区間です。",
+        "latitude": 35.06233,
+        "longitude": 135.74934,
+        "elevation": 91.1,
+        "elevation_change": -0.3,
+        "aid": []
+      },
+      {
+        "distance_km": 19.5,
+        "description": "鴨川河川敷を北上し、北大路橋をくぐった直後。右手に広大な京都府立植物園の緑が広がる、フラットで走りやすい区間です。",
+        "latitude": 35.05809,
+        "longitude": 135.75098,
+        "elevation": 84.5,
+        "elevation_change": -6.6,
+        "aid": []
+      },
+      {
+        "distance_km": 20.0,
+        "description": "賀茂川の西岸を南下する開放的な区間です。左手に賀茂川、右手に上賀茂神社の森を望み、平坦で走りやすい区間。応援も期待できます。",
+        "latitude": 35.05459,
+        "longitude": 135.75314,
+        "elevation": 80.8,
+        "elevation_change": -3.7,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 20.5,
+        "description": "20.5km地点 - 標高76.9m",
+        "latitude": 35.05124,
+        "longitude": 135.75679,
+        "elevation": 76.9,
+        "elevation_change": -3.9,
+        "aid": []
+      },
+      {
+        "distance_km": 21.0,
+        "description": "賀茂川（鴨川）の西岸を南下する平坦な区間です。左手に広がる賀茂川の景色と、対岸の京都府立植物園を望みながら走ります。",
+        "latitude": 35.0509,
+        "longitude": 135.76139,
+        "elevation": 78.5,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 21.5,
+        "description": "賀茂川西岸の半木道を南下。左手に京都府立植物園の緑が広がり、右手に賀茂川の流れを望む、平坦で景色の良い区間です。中間地点を過ぎ、後半への準備を。",
+        "latitude": 35.05145,
+        "longitude": 135.76701,
+        "elevation": 73.0,
+        "elevation_change": -5.5,
+        "aid": []
+      },
+      {
+        "distance_km": 22.0,
+        "description": "京都府立植物園の西側を南下する平坦な区間です。左手に広大な植物園、右手に賀茂川と対岸の景色が広がり、開放感のある走りやすい道が続きます。",
+        "latitude": 35.05164,
+        "longitude": 135.77248,
+        "elevation": 69.4,
+        "elevation_change": -3.6,
+        "aid": []
+      },
+      {
+        "distance_km": 22.5,
+        "description": "北山大橋を渡り、賀茂川右岸を北上。左手に賀茂川、右手に京都府立植物園の緑が広がる、見晴らしの良い平坦な直線コースです。",
+        "latitude": 35.05167,
+        "longitude": 135.77792,
+        "elevation": 70.1,
+        "elevation_change": 0.7,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 23.0,
+        "description": "北大路橋を渡り終え、鴨川東岸の河川敷を南下開始。左手に比叡山、右手に鴨川が広がる雄大な景色の中、フラットなコースを進みます。",
+        "latitude": 35.05176,
+        "longitude": 135.78337,
+        "elevation": 70.6,
+        "elevation_change": 0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 23.5,
+        "description": "北大路通から下鴨本通へ右折後、世界遺産・下鴨神社の広大な糺の森を左手に見ながら南下する平坦な区間。歴史的な景観が広がり、ランナーを癒やします。",
+        "latitude": 35.05175,
+        "longitude": 135.78797,
+        "elevation": 77.6,
+        "elevation_change": 7.0,
+        "aid": []
+      },
+      {
+        "distance_km": 24.0,
+        "description": "北大路橋を過ぎ、賀茂川沿いを北上する平坦な区間です。左手に雄大な賀茂川、右手に住宅街が広がり、比叡山を望む開放的な景色。中盤のペース維持に最適な区間です。",
+        "latitude": 35.05172,
+        "longitude": 135.78253,
+        "elevation": 71.2,
+        "elevation_change": -6.4,
+        "aid": []
+      },
+      {
+        "distance_km": 24.5,
+        "description": "24.5km地点 - 標高68.4m",
+        "latitude": 35.05161,
+        "longitude": 135.77695,
+        "elevation": 68.4,
+        "elevation_change": -2.8,
+        "aid": []
+      },
+      {
+        "distance_km": 25.0,
+        "description": "鴨川西岸を南下する平坦な区間です。左手に雄大な鴨川、右手に京都府立植物園の緑が広がり、開放感があります。応援も多く、リフレッシュできるでしょう。",
+        "latitude": 35.0515,
+        "longitude": 135.77156,
+        "elevation": 70.4,
+        "elevation_change": 2.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 25.5,
+        "description": "賀茂川（西岸）の河川敷を北上する平坦な区間です。左手に賀茂川、右手に京都府立植物園の北側が広がり、開放感があります。日差しを遮るものが少ないため、天候によっては注意が必要です。",
+        "latitude": 35.0477,
+        "longitude": 135.77073,
+        "elevation": 68.2,
+        "elevation_change": -2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 26.0,
+        "description": "26.0km地点は北大路橋を過ぎ、鴨川河川敷（西岸）を南下。左手に鴨川の開放的な景色、右手に住宅街が広がる。平坦で走りやすいが、風の影響を受けやすい区間です。",
+        "latitude": 35.04532,
+        "longitude": 135.77081,
+        "elevation": 65.8,
+        "elevation_change": -2.4,
+        "aid": []
+      },
+      {
+        "distance_km": 26.5,
+        "description": "京都府立植物園の北側を西進し、賀茂川に突き当たるカーブ地点です。左手に植物園、この後、美しい半木道の並木道に入り賀茂川沿いを南下します。比較的平坦な区間です。",
+        "latitude": 35.0497,
+        "longitude": 135.77053,
+        "elevation": 71.1,
+        "elevation_change": 5.3,
+        "aid": []
+      },
+      {
+        "distance_km": 27.0,
+        "description": "北大路通を東へ直進する平坦な区間です。左手に立命館大学の広大な敷地が続き、沿道からの応援が力になります。",
+        "latitude": 35.05137,
+        "longitude": 135.76696,
+        "elevation": 73.4,
+        "elevation_change": 2.3,
+        "aid": []
+      },
+      {
+        "distance_km": 27.5,
+        "description": "賀茂川沿いの平坦な直線コース。左手に賀茂川、右手に京都府立植物園の豊かな緑が広がる区間です。疲労が蓄積し始める地点ですが、景色を楽しみながらペースを維持しましょう。",
+        "latitude": 35.04833,
+        "longitude": 135.76489,
+        "elevation": 74.7,
+        "elevation_change": 1.3,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 28.0,
+        "description": "上賀茂神社を過ぎ、賀茂川（鴨川）沿いの西岸を南下する区間です。左手に賀茂川、右手に並木道が広がる開放的な景色の中を走ります。比較的平坦で、ペースを維持しやすいでしょう。",
+        "latitude": 35.04915,
+        "longitude": 135.76236,
+        "elevation": 75.3,
+        "elevation_change": 0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 28.5,
+        "description": "鴨川（賀茂川）西岸の河川敷を南下する平坦な区間。北大路橋を過ぎ、広々とした開放的な景色の中を走ります。疲労が蓄積する中、ペースを維持しやすい区間です。",
+        "latitude": 35.05045,
+        "longitude": 135.76097,
+        "elevation": 78.3,
+        "elevation_change": 3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 29.0,
+        "description": "御池通を東進する平坦な区間。左手に京都市役所、右手に京都ホテルオークラが見え、市街地中心部の応援が力になります。30km手前の粘りどころです。",
+        "latitude": 35.04865,
+        "longitude": 135.75872,
+        "elevation": 74.3,
+        "elevation_change": -4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 29.5,
+        "description": "賀茂川沿いの半木道。左手に賀茂川、右手に京都府立植物園が広がる平坦な直線コースです。桜並木が美しい区間ですが、疲労が蓄積し始める地点です。",
+        "latitude": 35.04492,
+        "longitude": 135.76143,
+        "elevation": 68.3,
+        "elevation_change": -6.0,
+        "aid": []
+      },
+      {
+        "distance_km": 30.0,
+        "description": "賀茂川（鴨川）西岸の河川敷コース。北大路橋をくぐり、北山橋へ向かうフラットな区間です。左手に賀茂川、右手に土手と木々が続き、終盤への踏ん張りどころとなります。",
+        "latitude": 35.04102,
+        "longitude": 135.76426,
+        "elevation": 67.8,
+        "elevation_change": -0.5,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 30.5,
+        "description": "烏丸通を南下する直線区間です。左手に広大な京都御苑の緑、右手には同志社大学の歴史ある建物が並びます。市街地ながら開放感があり、終盤の頑張りどころです。",
+        "latitude": 35.03704,
+        "longitude": 135.76677,
+        "elevation": 60.1,
+        "elevation_change": -7.7,
+        "aid": []
+      },
+      {
+        "distance_km": 31.0,
+        "description": "今出川通から寺町通へ左折し、商店街が始まる地点です。左手に商店が並び、沿道の応援が力になりますが、道幅がやや狭まり、疲労が蓄積する頃です。",
+        "latitude": 35.03301,
+        "longitude": 135.76927,
+        "elevation": 52.8,
+        "elevation_change": -7.3,
+        "aid": []
+      },
+      {
+        "distance_km": 31.5,
+        "description": "賀茂川沿いの半木道。左手に賀茂川、右手に京都府立植物園の北西角を望む平坦な区間です。応援も多く、終盤に向けてペースを維持しやすいでしょう。",
+        "latitude": 35.02898,
+        "longitude": 135.77105,
+        "elevation": 51.2,
+        "elevation_change": -1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 32.0,
+        "description": "丸太町通を西進する市街地。左手に京都大学医学部附属病院が広がり、比較的平坦な直線が続く。終盤の疲労がピークに達する踏ん張りどころです。",
+        "latitude": 35.02448,
+        "longitude": 135.77104,
+        "elevation": 50.5,
+        "elevation_change": -0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 32.5,
+        "description": "鴨川東岸の河川敷を南下するフラットな区間です。丸太町橋が近く、開けた景色が広がる。日差しを遮るものが少なく、終盤の疲労が蓄積する地点です。",
+        "latitude": 35.02005,
+        "longitude": 135.77117,
+        "elevation": 45.0,
+        "elevation_change": -5.5,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 33.0,
+        "description": "33.0km地点は、鴨川河川敷を南下する平坦な区間です。左手に鴨川、右手に京都市街地が広がり、多くの応援がランナーを後押しします。",
+        "latitude": 35.01749,
+        "longitude": 135.76831,
+        "elevation": 47.2,
+        "elevation_change": 2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 33.5,
+        "description": "京都市役所前を過ぎ、河原町通を北上。左手に商店街、右手に百貨店が並ぶ賑やかな市街地です。ゴールまで残り約8.7km、応援が力になる平坦な直線路です。",
+        "latitude": 35.01744,
+        "longitude": 135.76287,
+        "elevation": 51.2,
+        "elevation_change": 4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 34.0,
+        "description": "鴨川河川敷を南下するフラットな区間です。左手に鴨川、右手に京都府立植物園の塀が続きます。北大路橋をくぐった直後で、終盤の疲労が蓄積する地点です。",
+        "latitude": 35.01752,
+        "longitude": 135.76248,
+        "elevation": 52.5,
+        "elevation_change": 1.3,
+        "aid": []
+      },
+      {
+        "distance_km": 34.5,
+        "description": "34.5km地点 - 標高47.3m",
+        "latitude": 35.01754,
+        "longitude": 135.76794,
+        "elevation": 47.3,
+        "elevation_change": -5.2,
+        "aid": []
+      },
+      {
+        "distance_km": 35.0,
+        "description": "35.0km地点は下鴨本通を南下中。左手に京都府立植物園の緑が広がり、右手に住宅街が続きます。平坦な直線コースで、終盤の疲労と戦いながら進む地点です。",
+        "latitude": 35.01393,
+        "longitude": 135.76891,
+        "elevation": 47.3,
+        "elevation_change": 0.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 35.5,
+        "description": "鴨川河川敷を北上する平坦なコース。左手に京都府立植物園の緑、右手に鴨川の流れ。ゴールまで残り約7km、終盤の疲労が蓄積する地点です。",
+        "latitude": 35.01104,
+        "longitude": 135.76725,
+        "elevation": 41.9,
+        "elevation_change": -5.4,
+        "aid": []
+      },
+      {
+        "distance_km": 36.0,
+        "description": "鴨川河川敷の東岸を北上する平坦な区間です。左手に鴨川の開放的な景色が広がり、終盤の疲労を癒やします。丸太町橋を過ぎ、荒神橋へ向かう地点です。",
+        "latitude": 35.0142,
+        "longitude": 135.76887,
+        "elevation": 47.7,
+        "elevation_change": 5.8,
+        "aid": []
+      },
+      {
+        "distance_km": 36.5,
+        "description": "京都市役所前交差点付近。御池通を東進し、左手に京都市役所が見える地点です。終盤の平坦な直線区間で、沿道の熱い応援がランナーを後押しします。",
+        "latitude": 35.01765,
+        "longitude": 135.77039,
+        "elevation": 46.0,
+        "elevation_change": -1.7,
+        "aid": []
+      },
+      {
+        "distance_km": 37.0,
+        "description": "河原町通を南下。左手に京都市役所、右手に商業ビルが並ぶ市街地です。ゴールまで残り5km、平坦な直線コースでラストスパートの準備を。",
+        "latitude": 35.02071,
+        "longitude": 135.77217,
+        "elevation": 47.6,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 37.5,
+        "description": "鴨川を渡り終え、川端御池交差点に差し掛かる地点。左手に鴨川、右手に京阪三条駅方面の建物が見えます。この後、東大路通へ左折し、ゴールへ向かう最後のカーブが始まります。",
+        "latitude": 35.02518,
+        "longitude": 135.77227,
+        "elevation": 50.2,
+        "elevation_change": 2.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 38.0,
+        "description": "京都大学構内を走り、フィニッシュまで残り4km。左手に歴史ある京大の建物群、右手に東大路通方面の街並みが広がる。疲労困憊の中、多くの応援が力になる区間です。",
+        "latitude": 35.02526,
+        "longitude": 135.77762,
+        "elevation": 56.6,
+        "elevation_change": 6.4,
+        "aid": []
+      },
+      {
+        "distance_km": 38.5,
+        "description": "平安神宮の大鳥居をくぐり、左手に岡崎公園、右手に京都市京セラ美術館が見える地点です。ゴールまで残りわずか、大勢の応援が力になります。",
+        "latitude": 35.02884,
+        "longitude": 135.77964,
+        "elevation": 59.6,
+        "elevation_change": 3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 39.0,
+        "description": "京都市役所前を過ぎ、御池大橋で鴨川を渡る直後。ゴールまで残り約3kmの最終盤で、鴨川と東山の景色が広がり、沿道の熱い応援がランナーを後押しします。",
+        "latitude": 35.02876,
+        "longitude": 135.78495,
+        "elevation": 65.1,
+        "elevation_change": 5.5,
+        "aid": []
+      },
+      {
+        "distance_km": 39.5,
+        "description": "東大路通を南下する直線区間です。左手に熊野神社、右手に京都大学医学部附属病院が見えます。ゴールまで残りわずか、沿道の熱い声援がランナーを後押しします。",
+        "latitude": 35.02824,
+        "longitude": 135.79031,
+        "elevation": 76.5,
+        "elevation_change": 11.4,
+        "aid": []
+      },
+      {
+        "distance_km": 40.0,
+        "description": "平安神宮の大鳥居をくぐり、右手に京都市京セラ美術館、左手にロームシアター京都が見える岡崎公園内。ゴールまで残り約2kmの平坦な道で、最後の力を振り絞る区間です。",
+        "latitude": 35.02888,
+        "longitude": 135.78625,
+        "elevation": 66.2,
+        "elevation_change": -10.3,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 40.5,
+        "description": "神宮道を北上し、左手に京都市京セラ美術館、右手に岡崎公園が見える地点です。ゴールまで残り約1.7km。最後の力を振り絞る直線区間に入ります。",
+        "latitude": 35.02863,
+        "longitude": 135.78067,
+        "elevation": 61.8,
+        "elevation_change": -4.4,
+        "aid": []
+      },
+      {
+        "distance_km": 41.0,
+        "description": "目前に迫る平安神宮大鳥居がランナーを鼓舞。左手に京都市京セラ美術館、右手にロームシアター京都を望む、ゴールへ向かう直線区間です。",
+        "latitude": 35.02543,
+        "longitude": 135.77871,
+        "elevation": 56.2,
+        "elevation_change": -5.6,
+        "aid": []
+      },
+      {
+        "distance_km": 41.5,
+        "description": "京都市役所前、御池通を東へ。左手に京都市役所、右手にゼスト御池が見え、ゴールまで残り約700m。沿道の熱い声援がランナーを後押しする、感動のラストスパート区間です。",
+        "latitude": 35.02095,
+        "longitude": 135.77857,
+        "elevation": 61.6,
+        "elevation_change": 5.4,
+        "aid": []
+      },
+      {
+        "distance_km": 42.0,
+        "description": "平安神宮の大鳥居をくぐり、左に京都府立図書館、右に京都市京セラ美術館が見える地点です。ゴールゲートの応天門が目前に迫り、感動のフィニッシュまであとわずかです。",
+        "latitude": 35.01648,
+        "longitude": 135.77836,
+        "elevation": 49.1,
+        "elevation_change": -12.5,
+        "aid": []
+      },
+      {
+        "distance_km": 42.5,
+        "description": "ご指定の緯度経度から、ゴール直前の神宮道と判断します。平安神宮応天門が目の前に迫り、ゴールゲートが見える感動の最終直線。沿道の声援が最高潮に達します。",
+        "latitude": 35.01502,
+        "longitude": 135.78234,
+        "elevation": 55.3,
+        "elevation_change": 6.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 42.195,
+        "description": "京都マラソン2026のゴール地点です。平安神宮の朱色の鳥居をくぐり、応天門を正面に見ながらフィニッシュ。感動的な最後の直線で、多くの観客の声援に包まれます。",
+        "latitude": 35.01551,
+        "longitude": 135.77919,
+        "elevation": 47.2,
+        "elevation_change": -8.1,
+        "aid": []
+      }
+    ]
+  },
+  "chiba_marathon_2026": {
+    "race_name": "千葉アクアラインマラソン2026",
+    "race_date": "2026-9-21",
+    "start_time": "09:00",
+    "description": "東京湾アクアラインを含む“海の上を走る”コンセプト。木更津発着で海上区間の開放感が最大の特徴。大会設計は海・里山など千葉の自然や地域性を生かすルート設計が想定されている。",
+    "gpx_url": "https://storage.googleapis.com/future-run-bucket-cloudstorage/conf/gpx/chiba_marathon_2026.gpx",
+    "total_distance": 42.195,
+    "interval_km": 0.5,
+    "course_points": [
+      {
+        "distance_km": 0.0,
+        "description": "0.0km地点 - 標高22.399999618530273m",
+        "latitude": 35.37852223031223,
+        "longitude": 139.90903752855957,
+        "elevation": 22.399999618530273,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 0.5,
+        "description": "スタート直後、国道16号を北東へ進む緩やかな上り坂です。左手に袖ケ浦市役所、右手に袖ケ浦公園の入り口が見え始め、ランナーで埋め尽くされます。",
+        "latitude": 35.38054361008108,
+        "longitude": 139.91395577788353,
+        "elevation": 27.399999618530273,
+        "elevation_change": 5.0,
+        "aid": []
+      },
+      {
+        "distance_km": 1.0,
+        "description": "スタート直後の国道16号を北上する平坦な直線区間です。右手に木更津市役所朝日庁舎が見え、ランナーは序盤のペースを掴みながら進みます。",
+        "latitude": 35.38245636038482,
+        "longitude": 139.9179551191628,
+        "elevation": 22.799999237060547,
+        "elevation_change": -4.6,
+        "aid": []
+      },
+      {
+        "distance_km": 1.5,
+        "description": "木更津港南通りを北上する平坦な直線区間。左手に木更津港の広がりが見え始め、右手に市街地が続く。序盤のペースを掴むポイントです。",
+        "latitude": 35.38598966784775,
+        "longitude": 139.9196003191173,
+        "elevation": 23.0,
+        "elevation_change": 0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 2.0,
+        "description": "国道16号の直線区間を北上。左手に潮見公園、右手に潮見小学校が広がる、潮見交差点手前の地点です。平坦で走りやすい区間が続きます。",
+        "latitude": 35.387645261362195,
+        "longitude": 139.92333956994116,
+        "elevation": 23.0,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 2.5,
+        "description": "木更津金田ICを過ぎ、アクアライン本線への緩やかな上り坂の途中。左手にIC出口車線、右手に緑地が広がり、海ほたるへの期待感が高まる地点です。",
+        "latitude": 35.39220342412591,
+        "longitude": 139.92309800349176,
+        "elevation": 23.0,
+        "elevation_change": 0.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 3.0,
+        "description": "木更津潮浜公園通りを東進。左手に広がる潮浜公園の緑地、右手に工場群を見ながら、平坦な直線コースを進みます。序盤のペースを掴む区間です。",
+        "latitude": 35.39654474705458,
+        "longitude": 139.9242752417922,
+        "elevation": 22.600000381469727,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 3.5,
+        "description": "国道14号の平坦な直線区間。左手に商業施設、右手に店舗や住宅が並び、千葉商業高校が近づきます。序盤のペースを掴むのに適した走りやすい道です。",
+        "latitude": 35.40096293203533,
+        "longitude": 139.92386234924197,
+        "elevation": 23.200000762939453,
+        "elevation_change": 0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 4.0,
+        "description": "袖ケ浦公園通りを北上する平坦な直線区間です。左右に住宅地や店舗が広がり、前方には袖ケ浦公園の緑が見え始めます。",
+        "latitude": 35.405464600771666,
+        "longitude": 139.92330277338624,
+        "elevation": 23.600000381469727,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 4.5,
+        "description": "4.5km地点は、アクアライン本線に合流し、海ほたるへ向かう緩やかな上り坂の途中です。左手に広がる東京湾の雄大な景色がランナーを歓迎します。",
+        "latitude": 35.40502656251192,
+        "longitude": 139.91987532936037,
+        "elevation": 22.799999237060547,
+        "elevation_change": -0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 5.0,
+        "description": "三井アウトレットパーク木更津の北側を通過。左手にアウトレットパークの賑わいを感じながら、比較的平坦な直線を進みます。",
+        "latitude": 35.40820296853781,
+        "longitude": 139.91828796453774,
+        "elevation": 22.799999237060547,
+        "elevation_change": 0.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 5.5,
+        "description": "海ほたるPAを通過直後、アクアライン本線上の海上区間です。左手に海ほたるの建物、右手に広大な東京湾の絶景が広がる地点。風の影響に注意が必要です。",
+        "latitude": 35.41275216266513,
+        "longitude": 139.91834303364158,
+        "elevation": 22.399999618530273,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 6.0,
+        "description": "東京湾アクアライン連絡道から本線へ向かう緩やかな上り坂です。左手に三井アウトレットパーク木更津が見え、いよいよ海への期待が高まる地点です。",
+        "latitude": 35.41715760715306,
+        "longitude": 139.91916638799012,
+        "elevation": 24.200000762939453,
+        "elevation_change": 1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 6.5,
+        "description": "6.5km地点は、左手に木更津港の広大な水面と停泊する船、右手に工場地帯が広がる平坦な直線路です。潮風を感じながら進む区間です。",
+        "latitude": 35.42162633500993,
+        "longitude": 139.9195061903447,
+        "elevation": 31.200000762939453,
+        "elevation_change": 7.0,
+        "aid": []
+      },
+      {
+        "distance_km": 7.0,
+        "description": "東京湾アクアラインの海上区間。左手に木更津の街並み、右手に広大な海が広がる絶景ポイントです。海ほたるが目前に迫り、平坦で走りやすい区間が続きます。",
+        "latitude": 35.425491565838456,
+        "longitude": 139.92172555066645,
+        "elevation": 23.600000381469727,
+        "elevation_change": -7.6,
+        "aid": []
+      },
+      {
+        "distance_km": 7.5,
+        "description": "高架橋を走行中。右手に三井アウトレットパーク木更津が見え、東京湾アクアライン本線への合流が近づく地点です。遠くに海が見え始めます。",
+        "latitude": 35.428186850622296,
+        "longitude": 139.92611657828093,
+        "elevation": 23.399999618530273,
+        "elevation_change": -0.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 8.0,
+        "description": "国道16号の直線区間です。左手にイオンタウンやケーズデンキが見え、アクアライン連絡道への緩やかな上り坂が始まる地点です。",
+        "latitude": 35.431395107880235,
+        "longitude": 139.9242718052119,
+        "elevation": 23.799999237060547,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 8.5,
+        "description": "アクアライン連絡道、海ほたるへ向かう緩やかな上り坂。左手に三井アウトレットパーク木更津が見え、高架橋から視界が開け始めます。",
+        "latitude": 35.43439373373985,
+        "longitude": 139.9203249346465,
+        "elevation": 27.200000762939453,
+        "elevation_change": 3.4,
+        "aid": []
+      },
+      {
+        "distance_km": 9.0,
+        "description": "三井アウトレットパーク木更津の南側を通過する平坦な直線区間です。左手にアウトレットパークの広大な敷地が見え、応援も期待できるポイントです。",
+        "latitude": 35.43700863607228,
+        "longitude": 139.9157919175923,
+        "elevation": 36.599998474121094,
+        "elevation_change": 9.4,
+        "aid": []
+      },
+      {
+        "distance_km": 9.5,
+        "description": "海上区間に入り、東京湾の広大な景色が広がる地点です。左手に木更津の街並み、右手に広がる大海原が特徴。海ほたるPAが間近に迫り、風の影響を受けやすい区間です。",
+        "latitude": 35.43929454870522,
+        "longitude": 139.91116183809936,
+        "elevation": 38.20000076293945,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 10.0,
+        "description": "海ほたるPAを過ぎ、木更津方面へ向かうアクアライン海上区間。左手に広がる東京湾の絶景と、右手に遠ざかる海ほたるを望む。風の影響を受けやすい平坦な直線コースです。",
+        "latitude": 35.442219246178865,
+        "longitude": 139.90685211494565,
+        "elevation": 40.400001525878906,
+        "elevation_change": 2.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 10.5,
+        "description": "アクアライン海上区間のほぼ中央。左手に東京湾の広大な景色、右手に海ほたるが迫り、潮風を感じながら走る絶景ポイントです。視界が開け、開放感があります。",
+        "latitude": 35.4450530000031,
+        "longitude": 139.90269075147808,
+        "elevation": 41.20000076293945,
+        "elevation_change": 0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 11.0,
+        "description": "海ほたるを過ぎ、木更津方面への緩やかな下り坂が始まる地点です。左手に海ほたるの建物、右手には広大な東京湾の絶景が広がり、開放感あふれる区間です。",
+        "latitude": 35.44798297807574,
+        "longitude": 139.89838915877044,
+        "elevation": 42.79999923706055,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 11.5,
+        "description": "海ほたるPAを過ぎ、いよいよ海底トンネル（アクアトンネル）へ突入する地点です。海上からトンネル内へと景色が大きく変わり、風の影響もなくなります。",
+        "latitude": 35.450858138501644,
+        "longitude": 139.8941749893129,
+        "elevation": 46.599998474121094,
+        "elevation_change": 3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 12.0,
+        "description": "海ほたるPAを過ぎ、木更津へ戻る海上区間です。左手に広がる東京湾の絶景を望み、風を感じて走る直線コース。緩やかな下り坂でペースを上げやすい地点です。",
+        "latitude": 35.45373103581369,
+        "longitude": 139.88992385566235,
+        "elevation": 62.0,
+        "elevation_change": 15.4,
+        "aid": []
+      },
+      {
+        "distance_km": 12.5,
+        "description": "東京湾アクアラインの海上区間。広大な東京湾を左手に望む直線コースで、海ほたるPAが近づき、開放感あふれる絶景が広がります。",
+        "latitude": 35.45657593756914,
+        "longitude": 139.8857728857547,
+        "elevation": 64.80000305175781,
+        "elevation_change": 2.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 13.0,
+        "description": "海底トンネルを抜け、視界が開ける海上区間です。左手に広がる東京湾の雄大な景色を望み、潮風を感じながら走る爽快な区間。前方には木更津の陸地が見え始めます。",
+        "latitude": 35.45948353596032,
+        "longitude": 139.8814718797803,
+        "elevation": 49.599998474121094,
+        "elevation_change": -15.2,
+        "aid": []
+      },
+      {
+        "distance_km": 13.5,
+        "description": "海ほたるPAを過ぎ、東京湾の海上から海底トンネルへ入る地点です。景色が海からトンネルに変わり、風の影響が少なくなる区間。緩やかな下り坂が始まります。",
+        "latitude": 35.46209827065468,
+        "longitude": 139.87694581970572,
+        "elevation": 31.600000381469727,
+        "elevation_change": -18.0,
+        "aid": []
+      },
+      {
+        "distance_km": 14.0,
+        "description": "海ほたるパーキングエリアが間近に迫り、左手にその全景、右手に広大な東京湾の絶景が広がる。緩やかな上り坂が続く地点です。",
+        "latitude": 35.463194539770484,
+        "longitude": 139.87676912918687,
+        "elevation": 32.0,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 14.5,
+        "description": "海ほたるPAを折り返し、木更津方面へ戻り始める地点。左手に海ほたる施設、右手に広がる東京湾の絶景が望めます。折り返し直後の高揚感と、すれ違うランナーたち。",
+        "latitude": 35.46015316620469,
+        "longitude": 139.88073837943375,
+        "elevation": 45.20000076293945,
+        "elevation_change": 13.2,
+        "aid": []
+      },
+      {
+        "distance_km": 15.0,
+        "description": "海ほたるPAを折り返し、アクアトンネルへ向かう下り坂の始まりです。左手に海ほたるPA、右手に東京湾の絶景が広がり、この先は長いトンネル区間に入ります。",
+        "latitude": 35.45721639879048,
+        "longitude": 139.8850096296519,
+        "elevation": 64.0,
+        "elevation_change": 18.8,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 15.5,
+        "description": "海ほたるPAを過ぎ、木更津へ向かう海上区間。左手に広がる東京湾の絶景と、遠くに見える木更津の陸地が特徴。風の影響を受けやすい地点です。",
+        "latitude": 35.45434609986842,
+        "longitude": 139.88919471390545,
+        "elevation": 66.19999694824219,
+        "elevation_change": 2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 16.0,
+        "description": "アクアブリッジを渡り終え、海ほたるPAが目前に迫る地点。左手に木更津の陸地、右手に東京湾の雄大な景色が広がり、開放感あふれる区間です。",
+        "latitude": 35.45145073905587,
+        "longitude": 139.89344978705049,
+        "elevation": 52.20000076293945,
+        "elevation_change": -14.0,
+        "aid": []
+      },
+      {
+        "distance_km": 16.5,
+        "description": "海ほたるを折り返し、木更津へ向かうアクアライン上の下り坂。左手に広がる東京湾の絶景、右手にアクアラインの構造物と遠く木更津の街並みが望める、開放感あふれる海上区間です。",
+        "latitude": 35.448527466505766,
+        "longitude": 139.89773159846663,
+        "elevation": 44.0,
+        "elevation_change": -8.2,
+        "aid": []
+      },
+      {
+        "distance_km": 17.0,
+        "description": "アクアライン海上区間。左手に海ほたるパーキングエリアが間近に迫り、広大な東京湾の景色が広がります。潮風を感じながらの開放的な走行です。",
+        "latitude": 35.44568524695933,
+        "longitude": 139.90193009376526,
+        "elevation": 43.400001525878906,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 17.5,
+        "description": "アクアラインを降りてすぐ、左手に三井アウトレットパーク木更津が広がる平坦な直線区間です。応援が増え、活気ある商業エリアを走ります。",
+        "latitude": 35.44276122003794,
+        "longitude": 139.90620360709727,
+        "elevation": 42.20000076293945,
+        "elevation_change": -1.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 18.0,
+        "description": "三井アウトレットパーク木更津の北側、国道409号線を東へ。右手にアウトレットパークの建物が見え、応援も多く、比較的平坦で走りやすい区間です。",
+        "latitude": 35.43993014842272,
+        "longitude": 139.91036681458354,
+        "elevation": 41.20000076293945,
+        "elevation_change": -1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 18.5,
+        "description": "海ほたるを折り返し、木更津方面へ戻るアクアブリッジの海上区間です。左手に木更津市街、右手に広大な東京湾が広がる開放的な眺めが特徴です。",
+        "latitude": 35.43741239234805,
+        "longitude": 139.91498105227947,
+        "elevation": 39.400001525878906,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 19.0,
+        "description": "アクアブリッジ上の海上区間。左手に広がる東京湾の絶景と、遠くに見える富士山がランナーを励まします。緩やかな下り坂でペースを維持しやすい地点です。",
+        "latitude": 35.43566250242293,
+        "longitude": 139.91997574456036,
+        "elevation": 37.400001525878906,
+        "elevation_change": -2.0,
+        "aid": []
+      },
+      {
+        "distance_km": 19.5,
+        "description": "海ほたるを過ぎ、木更津へ向かう海上区間。左手に広がる東京湾、右手に木更津の街並みが遠望できます。風の影響を受けやすい直線コースです。",
+        "latitude": 35.43546703644097,
+        "longitude": 139.9242023192346,
+        "elevation": 28.0,
+        "elevation_change": -9.4,
+        "aid": []
+      },
+      {
+        "distance_km": 20.0,
+        "description": "アクアライン連絡道から一般道へ降り、左手に三井アウトレットパーク木更津が見える平坦な直線区間。周辺は開発されたばかりの新しい街並みが広がり、視界が開けているため、気分転換になるでしょう。",
+        "latitude": 35.43836994096637,
+        "longitude": 139.92829201743007,
+        "elevation": 28.0,
+        "elevation_change": 0.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 20.5,
+        "description": "アクアライン海上区間のほぼ中間地点。左手に広がる東京湾の絶景を楽しみながら、木更津方面へ向かう平坦な直線コース。海ほたるを過ぎた開放感も味わえます。",
+        "latitude": 35.44015746563673,
+        "longitude": 139.93253141641617,
+        "elevation": 29.200000762939453,
+        "elevation_change": 1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 21.0,
+        "description": "ハーフマラソンゴール直前、潮浜公園の南側道路です。左手に公園、右手に木更津港の穏やかな水面が広がる平坦な直線。ゴールまであとわずか、最後の力を振り絞る地点です。",
+        "latitude": 35.43949889950454,
+        "longitude": 139.9372313171625,
+        "elevation": 29.0,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 21.5,
+        "description": "アクアラインからの下り坂を終え、陸上区間へ。左手に三井アウトレットパーク木更津が見え、応援も増える平坦な一般道です。",
+        "latitude": 35.43867998756468,
+        "longitude": 139.9416564591229,
+        "elevation": 29.200000762939453,
+        "elevation_change": 0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 22.0,
+        "description": "海底トンネルを抜け、海上区間へ。左手に海ほたるPAが見え始め、視界が開ける開放的な地点です。潮風を感じながら進みます。",
+        "latitude": 35.43486806564033,
+        "longitude": 139.94288281537592,
+        "elevation": 30.600000381469727,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 22.5,
+        "description": "海ほたるを過ぎ、広大な東京湾と空が広がる海上区間です。左手に木更津の陸地が少しずつ見え始め、風の影響を受けやすい地点です。",
+        "latitude": 35.43075431138277,
+        "longitude": 139.9449671432376,
+        "elevation": 31.399999618530273,
+        "elevation_change": 0.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 23.0,
+        "description": "アクアライン海上区間。左手に海ほたるPAが見え始め、東京湾の広大な景色が広がる地点です。潮風を感じながら進みます。",
+        "latitude": 35.43090686202049,
+        "longitude": 139.94898861274123,
+        "elevation": 31.200000762939453,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 23.5,
+        "description": "アクアライン連絡道の高架を左手に見ながら、国道409号線を木更津市街地へ。右手に田畑が広がる平坦な道で、海上区間を終え陸上に戻った開放感があります。",
+        "latitude": 35.43265323154628,
+        "longitude": 139.95408648625016,
+        "elevation": 31.200000762939453,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 24.0,
+        "description": "24.0km地点は、海ほたるを折り返し、木更津へ戻る海上区間です。左手に広がる東京湾の絶景と、右手に近づく房総半島の陸地を望む、風の影響を受けやすい直線路です。",
+        "latitude": 35.42852757498622,
+        "longitude": 139.9560322612524,
+        "elevation": 34.79999923706055,
+        "elevation_change": 3.6,
+        "aid": []
+      },
+      {
+        "distance_km": 24.5,
+        "description": "左手に東京湾の広がり、右手に木更津市街地が遠望できる海上区間です。海ほたるPAを過ぎ、木更津へ向かう緩やかな下り坂で、ペースを上げやすいでしょう。",
+        "latitude": 35.42543364688754,
+        "longitude": 139.95782188139856,
+        "elevation": 37.0,
+        "elevation_change": 2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 25.0,
+        "description": "アクアライン海上区間。左手に海ほたるPAが見え始め、右手に東京湾の絶景が広がる。緩やかな上り坂が続く地点です。",
+        "latitude": 35.42462881654501,
+        "longitude": 139.9629673641175,
+        "elevation": 41.20000076293945,
+        "elevation_change": 4.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 25.5,
+        "description": "海ほたるPAを過ぎ、木更津方面へ向かう海上区間。左手に広がる東京湾と、遠くに見え始める木更津の街並みが特徴。緩やかな下り坂が続く。",
+        "latitude": 35.42469369247556,
+        "longitude": 139.96816045604646,
+        "elevation": 42.599998474121094,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 26.0,
+        "description": "海ほたるを過ぎ、東京湾の絶景が広がる海上区間です。左手に広大な海、右手に木更津方面の陸地を望む、風の影響を受けやすい平坦な直線コースが続きます。",
+        "latitude": 35.42359298095107,
+        "longitude": 139.97355815023184,
+        "elevation": 39.400001525878906,
+        "elevation_change": -3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 26.5,
+        "description": "アクアブリッジ上の緩やかな下り坂。左手に広がる東京湾の絶景、右手には木更津方面の陸地が見え始め、ゴールへの期待が高まる地点です。",
+        "latitude": 35.420703990384936,
+        "longitude": 139.97749596834183,
+        "elevation": 39.0,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 27.0,
+        "description": "海ほたるを過ぎ、アクアトンネルに入った直後です。単調なトンネル内ですが、潮風から解放され、緩やかな下り坂が続くため、ペースを維持しやすいでしょう。",
+        "latitude": 35.41927873156965,
+        "longitude": 139.98218212276697,
+        "elevation": 41.0,
+        "elevation_change": 2.0,
+        "aid": []
+      },
+      {
+        "distance_km": 27.5,
+        "description": "アクアライン海上区間。左手に広がる東京湾の絶景と、右手に木更津方面の陸地を望む。風の影響を受けやすい平坦な直線コースです。",
+        "latitude": 35.41804256848991,
+        "longitude": 139.98737789690495,
+        "elevation": 40.400001525878906,
+        "elevation_change": -0.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 28.0,
+        "description": "アクアライン海上区間、海ほたるへ向かう緩やかな上り坂です。左手に広がる東京湾の絶景が広がり、右手はアクアラインの壁が続きます。開放感と潮風を感じながら進む区間です。",
+        "latitude": 35.4183538723737,
+        "longitude": 139.99241894111037,
+        "elevation": 42.0,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 28.5,
+        "description": "左手に広がる東京湾、右手に木更津の街並みが遠望できる海上区間です。潮風を感じながら、緩やかな下り基調で進みます。風の影響を受けやすい地点です。",
+        "latitude": 35.41392378509045,
+        "longitude": 139.9909157305956,
+        "elevation": 41.400001525878906,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 29.0,
+        "description": "東京湾アクアラインの海上橋上。左右に広がる雄大な東京湾の絶景が広がり、前方に海ほたるPAが見えてきます。風の影響に注意。",
+        "latitude": 35.41220985352993,
+        "longitude": 139.98752642422915,
+        "elevation": 40.400001525878906,
+        "elevation_change": -1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 29.5,
+        "description": "アクアラインからの下り坂を終え、右手に袖ケ浦公園の緑が広がる平坦な区間です。左手は住宅地や畑が続き、比較的走りやすい直線コースに入ります。",
+        "latitude": 35.41404758580029,
+        "longitude": 139.98246987350285,
+        "elevation": 38.79999923706055,
+        "elevation_change": -1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 30.0,
+        "description": "海ほたるからの復路、木更津金田ICを過ぎた橋梁区間。左手に東京湾の広大な景色、右手に木更津の街並みが広がり、陸上へ戻る開放感を感じる地点。風の影響を受けやすい。",
+        "latitude": 35.41228654794395,
+        "longitude": 139.9790929723531,
+        "elevation": 39.599998474121094,
+        "elevation_change": 0.8,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 30.5,
+        "description": "海ほたるを過ぎ、木更津方面へ緩やかな下り坂を終え、海上区間を直進する地点です。左手に広がる東京湾の景色、右手に木更津市街地が見え始めます。風の影響を受けやすい区間です。",
+        "latitude": 35.40881258435547,
+        "longitude": 139.97567240148783,
+        "elevation": 46.400001525878906,
+        "elevation_change": 6.8,
+        "aid": []
+      },
+      {
+        "distance_km": 31.0,
+        "description": "アクアトンネル内、木更津方面へ向かう緩やかな下り坂です。単調な景色が続きますが、集中してペースを維持しやすい区間。トンネルを抜ければ木更津市街地へ向かいます。",
+        "latitude": 35.40485356003046,
+        "longitude": 139.97315254993737,
+        "elevation": 44.599998474121094,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 31.5,
+        "description": "アクアラインを渡り終え、左手に三井アウトレットパーク木更津が見える平坦な直線区間です。疲労が蓄積する後半戦、沿道の応援が力になります。",
+        "latitude": 35.40212910622358,
+        "longitude": 139.96975301764905,
+        "elevation": 40.79999923706055,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 32.0,
+        "description": "海ほたるを過ぎ、木更津方面へ向かうアクアライン本線上。左手に広がる東京湾の景色、右手に海ほたるを望み、海底トンネルへ向かう緩やかな下り坂です。",
+        "latitude": 35.398019794374704,
+        "longitude": 139.96807303279638,
+        "elevation": 41.400001525878906,
+        "elevation_change": 0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 32.5,
+        "description": "アクアラインを降り、木更津市街地へ向かう国道409号の直線区間です。左手に商業施設、右手に田畑が広がる平坦な道で、疲労が蓄積する後半戦ながらペースを維持しやすいでしょう。",
+        "latitude": 35.393550815060735,
+        "longitude": 139.9691439885646,
+        "elevation": 51.400001525878906,
+        "elevation_change": 10.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 33.0,
+        "description": "アクアラインを降り、木更津金田ICを過ぎた陸上区間。左手に商業施設、右手に田園風景が広がる直線路です。終盤の単調な道で、精神力が試される踏ん張りどころとなります。",
+        "latitude": 35.38938852958381,
+        "longitude": 139.97106679715216,
+        "elevation": 48.599998474121094,
+        "elevation_change": -2.8,
+        "aid": []
+      },
+      {
+        "distance_km": 33.5,
+        "description": "海ほたるPAを過ぎ、アクアトンネルへ向かう下り坂の途中。左手に広大な東京湾の絶景、右手に海ほたるPAが見え、いよいよトンネルへ突入する直前の地点です。",
+        "latitude": 35.38520093075931,
+        "longitude": 139.96935739181936,
+        "elevation": 47.79999923706055,
+        "elevation_change": -0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 34.0,
+        "description": "木更津港の南側、潮見交差点手前の直線路。左手に広がる木更津港の風景を眺めつつ、市街地へ向かう平坦な区間です。終盤のペースアップに最適。",
+        "latitude": 35.38152437657118,
+        "longitude": 139.9663637112826,
+        "elevation": 59.0,
+        "elevation_change": 11.2,
+        "aid": []
+      },
+      {
+        "distance_km": 34.5,
+        "description": "アクアラインからの下り坂を終え、左手に三井アウトレットパーク木更津を見ながら、平坦な市街地へ。応援が増え、ラストスパートへの活力が湧く区間です。",
+        "latitude": 35.37787430919707,
+        "longitude": 139.96669127605855,
+        "elevation": 71.5999984741211,
+        "elevation_change": 12.6,
+        "aid": []
+      },
+      {
+        "distance_km": 35.0,
+        "description": "アクアラインを降り、国道409号線を直進。右手に三井アウトレットパーク木更津が見え、ゴールまで残り7kmの平坦な区間です。",
+        "latitude": 35.373613284900784,
+        "longitude": 139.96773448772728,
+        "elevation": 53.0,
+        "elevation_change": -18.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 35.5,
+        "description": "海ほたるPAを過ぎ、木更津方面への下り坂の終盤。左手に海ほたるの建物、右手に広大な東京湾の景色が広がる。ゴールまで残り約7km、ラストスパートの始まりです。",
+        "latitude": 35.37242213264108,
+        "longitude": 139.96825081296265,
+        "elevation": 52.599998474121094,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 36.0,
+        "description": "木更津港沿いの平坦な直線区間です。左手に広がる港の開放的な風景、右手には市街地の建物が見え始めます。ゴールまで残り約6km、最後の力を振り絞る地点です。",
+        "latitude": 35.373016577214,
+        "longitude": 139.96292646043003,
+        "elevation": 50.79999923706055,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 36.5,
+        "description": "海ほたるを過ぎ、木更津金田ICへ向かう緩やかな下り坂の始まり。左手に木更津の街並みや工場地帯が見え始め、海上区間から陸上区間への移行を感じる地点です。",
+        "latitude": 35.374106308445334,
+        "longitude": 139.95777343399823,
+        "elevation": 47.0,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 37.0,
+        "description": "アクアラインのトンネルを抜け、木更津側の陸上区間へ。左手に東京湾の広大な景色、右手に木更津市街が見え始める緩やかな下り坂。ゴールまであと5kmです。",
+        "latitude": 35.376041773706675,
+        "longitude": 139.95278276503086,
+        "elevation": 44.400001525878906,
+        "elevation_change": -2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 37.5,
+        "description": "袖ケ浦公園を過ぎ、県道87号線を北東へ進む直線区間です。左手に公園の緑、右手に住宅地が広がり、ゴールまで残り約5km。沿道の応援がランナーを力強く後押しします。",
+        "latitude": 35.37661266513169,
+        "longitude": 139.94731357321143,
+        "elevation": 43.20000076293945,
+        "elevation_change": -1.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 38.0,
+        "description": "木更津港沿いの富士見通りを北上する平坦な直線区間です。左手に広がる木更津港の海を眺め、右手に市街地の建物が続きます。ゴールまで残り約4km、終盤の踏ん張りどころです。",
+        "latitude": 35.38066363893449,
+        "longitude": 139.9472135771066,
+        "elevation": 59.20000076293945,
+        "elevation_change": 16.0,
+        "aid": []
+      },
+      {
+        "distance_km": 38.5,
+        "description": "袖ケ浦市街地を走る平坦な直線路です。ゴールまで残り約3.7kmで、沿道の応援が力になります。左手に袖ケ浦駅方面、右手に商業施設が見え始め、ラストスパートへの意識が高まる地点です。",
+        "latitude": 35.38431253284216,
+        "longitude": 139.9463858641684,
+        "elevation": 64.19999694824219,
+        "elevation_change": 5.0,
+        "aid": []
+      },
+      {
+        "distance_km": 39.0,
+        "description": "左手に三井アウトレットパーク木更津が見える国道409号線の直線区間。ゴールまで残り3km、平坦でラストスパートを意識する地点です。",
+        "latitude": 35.38627188652754,
+        "longitude": 139.94138035923243,
+        "elevation": 41.79999923706055,
+        "elevation_change": -22.4,
+        "aid": []
+      },
+      {
+        "distance_km": 39.5,
+        "description": "ゴールまで残り500mの直線区間。左手に袖ケ浦市役所、右手に袖ケ浦公園が見え、沿道の熱い応援がランナーを後押しします。最後の力を振り絞りましょう。",
+        "latitude": 35.38681042380631,
+        "longitude": 139.93593002669513,
+        "elevation": 38.400001525878906,
+        "elevation_change": -3.4,
+        "aid": []
+      },
+      {
+        "distance_km": 40.0,
+        "description": "国道16号を北上。木更津市街地に入り、左手に木更津潮見郵便局、右手に商業施設が並ぶ。ゴールまで残り約2kmの平坦な直線で、ラストスパートを意識する地点です。",
+        "latitude": 35.38653424009681,
+        "longitude": 139.93058622814715,
+        "elevation": 37.79999923706055,
+        "elevation_change": -0.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 40.5,
+        "description": "ゴールまで残り約1.7km。潮見通りを直進し、左手に木更津市役所が見え始めます。沿道の応援が力となり、最後の力を振り絞る区間です。",
+        "latitude": 35.38634807802737,
+        "longitude": 139.9250139389187,
+        "elevation": 40.400001525878906,
+        "elevation_change": 2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 41.0,
+        "description": "国道16号を北上中。左手に袖ケ浦公園の緑が広がり、ゴールまで残り1km強。沿道の応援が力になる、緩やかな上り坂が続く区間です。",
+        "latitude": 35.38535239174962,
+        "longitude": 139.92045829072595,
+        "elevation": 36.599998474121094,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 41.5,
+        "description": "木更津駅東口ロータリーを抜け、ゴールへ向かう最後の直線手前。右手に駅ビル、左手に商店街が広がり、大勢の応援がランナーを後押しします。",
+        "latitude": 35.38146637380123,
+        "longitude": 139.91958037018776,
+        "elevation": 35.79999923706055,
+        "elevation_change": -0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 42.0,
+        "description": "潮浜公園内、フィニッシュゲートが目前に迫る最後の直線です。左手に公園の緑地、右手にゴールゲートが見え始め、大歓声に包まれる感動の瞬間です。",
+        "latitude": 35.377953853458166,
+        "longitude": 139.91864478215575,
+        "elevation": 37.0,
+        "elevation_change": 1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 42.195,
+        "description": "袖ケ浦公園陸上競技場内、ゴールライン上です。左手にスタンド、右手に芝生が広がり、大歓声の中、感動のフィニッシュを迎える地点です。",
+        "latitude": 35.37627906538546,
+        "longitude": 139.9186182115227,
+        "elevation": 37.79999923706055,
+        "elevation_change": 0.8,
+        "aid": []
+      }
+    ]
+  },
+  "osaka_marathon_2026": {
+    "race_name": "大阪マラソン2026",
+    "race_date": "2026-02-22",
+    "start_time": "09:00",
+    "description": "大阪中心部（御堂筋や道頓堀、大阪城周辺など）を巡るフラット寄りの都市コース。高低差小さく記録を狙いやすい区間が多い一方、都市部の曲がりや橋梁で局所的なアップダウンがある。主要観光地を通過する観客の声援が魅力。",
+    "gpx_url": "https://storage.googleapis.com/future-run-bucket-cloudstorage/conf/gpx/osaka_marathon_2026.gpx",
+    "total_distance": 42.195,
+    "interval_km": 0.5,
+    "course_points": [
+      {
+        "distance_km": 0.0,
+        "description": "大阪城公園内、大阪城を背にスタートします。広々とした公園内を走り出し、歴史的景観を楽しみながら市街地へと向かう、壮大な旅の始まりです。",
+        "latitude": 34.68619,
+        "longitude": 135.52053,
+        "elevation": 19.3,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 0.5,
+        "description": "スタート直後の興奮の中、左手に大阪府庁、右手に大阪府警本部を見ながら谷町筋を北上。馬場町交差点手前で、まだ集団が固まる緩やかな上り坂です。",
+        "latitude": 34.69051,
+        "longitude": 135.52026,
+        "elevation": 29.3,
+        "elevation_change": 10.0,
+        "aid": []
+      },
+      {
+        "distance_km": 1.0,
+        "description": "2026年コースは未発表ですが、直近のコースでは大阪城ホールを左手に、緩やかな下り坂を走ります。大阪城公園内の緑豊かな景色と、多くの応援がランナーを後押しします。",
+        "latitude": 34.69273,
+        "longitude": 135.52506,
+        "elevation": 7.2,
+        "elevation_change": -22.1,
+        "aid": []
+      },
+      {
+        "distance_km": 1.5,
+        "description": "大阪歴史博物館を左手に、大阪城公園の緑を右手に望む直線区間。序盤の勢いそのままに、大阪城大手門交差点へ向かいます。",
+        "latitude": 34.69634,
+        "longitude": 135.52646,
+        "elevation": 6.1,
+        "elevation_change": -1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 2.0,
+        "description": "大阪城大手前交差点を曲がり、谷町筋を南下。左手に大阪城の石垣、右手に大阪府庁が見える地点です。ここから平坦な直線コースが始まり、ペースを上げやすい区間です。",
+        "latitude": 34.69762,
+        "longitude": 135.52193,
+        "elevation": 7.7,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 2.5,
+        "description": "御堂筋を南下する直線区間。左右に高層ビルが立ち並ぶオフィス街で、左手に本町ガーデンシティ、右手に船場センタービルが見える。緩やかな下り坂が続く。",
+        "latitude": 34.69722,
+        "longitude": 135.51676,
+        "elevation": 13.3,
+        "elevation_change": 5.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 3.0,
+        "description": "御堂筋の広い直線コースを南下。本町駅周辺のオフィス街で、両側に高層ビルが立ち並びます。応援も多く、まだ序盤でペースを掴む時期です。",
+        "latitude": 34.69739,
+        "longitude": 135.51144,
+        "elevation": 15.9,
+        "elevation_change": 2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 3.5,
+        "description": "御堂筋の広々とした直線区間。左右に高層オフィスビルが立ち並び、本町駅付近を通過します。序盤でペースを掴みやすい、走りやすい区間です。",
+        "latitude": 34.69316,
+        "longitude": 135.51182,
+        "elevation": 15.1,
+        "elevation_change": -0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 4.0,
+        "description": "御堂筋を南下する直線区間。本町駅を過ぎ、左右に高層オフィスビルが立ち並ぶ大通りです。スタート直後の混雑が落ち着き、ランナーが自身のペースを掴み始める地点となります。",
+        "latitude": 34.69055,
+        "longitude": 135.50977,
+        "elevation": 12.5,
+        "elevation_change": -2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 4.5,
+        "description": "御堂筋の直線区間。左右に高層ビルが立ち並ぶオフィス街が広がり、沿道からの熱い応援が力になります。フラットで走りやすい地点です。",
+        "latitude": 34.69296,
+        "longitude": 135.50609,
+        "elevation": 1.9,
+        "elevation_change": -10.6,
+        "aid": []
+      },
+      {
+        "distance_km": 5.0,
+        "description": "御堂筋の広々とした直線区間。左手に大阪市役所、右手に日本銀行大阪支店が見え、沿道の応援も多い。都市の中心部を駆け抜けるフラットなコースです。",
+        "latitude": 34.69442,
+        "longitude": 135.50124,
+        "elevation": -1.3,
+        "elevation_change": -3.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 5.5,
+        "description": "御堂筋の広々とした直線区間。左右にオフィスビルが立ち並び、美しいイチョウ並木が続きます。本町駅を過ぎたあたりで、地下には船場センタービルが広がるエリアです。",
+        "latitude": 34.69046,
+        "longitude": 135.50077,
+        "elevation": 17.8,
+        "elevation_change": 19.1,
+        "aid": []
+      },
+      {
+        "distance_km": 6.0,
+        "description": "御堂筋の広々とした直線区間。本町通を過ぎ、左手に大阪ガスビル、右手に船場センタービルが見える。都心のビル群の中を駆け抜けます。",
+        "latitude": 34.68595,
+        "longitude": 135.50053,
+        "elevation": 24.0,
+        "elevation_change": 6.2,
+        "aid": []
+      },
+      {
+        "distance_km": 6.5,
+        "description": "御堂筋の広々とした直線区間を南下。左手に大阪ガスビル、右手に船場センタービルが並ぶオフィス街です。本町駅が近く、沿道の応援も増え始める地点です。",
+        "latitude": 34.68156,
+        "longitude": 135.50042,
+        "elevation": 17.4,
+        "elevation_change": -6.6,
+        "aid": []
+      },
+      {
+        "distance_km": 7.0,
+        "description": "道頓堀橋を渡り、堺筋を南下するフラットな直線区間です。左手に宗右衛門町の繁華街、右手に道頓堀の活気ある風景が広がり、観光客の応援がランナーを後押しします。",
+        "latitude": 34.67719,
+        "longitude": 135.50016,
+        "elevation": 18.7,
+        "elevation_change": 1.3,
+        "aid": []
+      },
+      {
+        "distance_km": 7.5,
+        "description": "千日前通りを東進。右手に「なんばグランド花月」、左手に「道具屋筋」の入り口が見える賑やかな繁華街です。沿道の応援も多く、活気あふれる区間です。",
+        "latitude": 34.67296,
+        "longitude": 135.50025,
+        "elevation": 30.0,
+        "elevation_change": 11.3,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 8.0,
+        "description": "中央大通りを西へ直進。JR森ノ宮駅を左手に見ながら、大阪国際がんセンターを右手に進む。道幅が広く、比較的フラットで走りやすい区間です。",
+        "latitude": 34.66863,
+        "longitude": 135.50018,
+        "elevation": 18.0,
+        "elevation_change": -12.0,
+        "aid": []
+      },
+      {
+        "distance_km": 8.5,
+        "description": "堺筋を北上し、大阪の電気街「でんでんタウン」の中心部を通過。左手に家電量販店、右手にアニメショップなどが並び、活気ある応援がランナーを後押しします。",
+        "latitude": 34.66754,
+        "longitude": 135.49684,
+        "elevation": 7.6,
+        "elevation_change": -10.4,
+        "aid": []
+      },
+      {
+        "distance_km": 9.0,
+        "description": "大阪マラソン（現行コース）の9.0km地点は、御堂筋を南下する広々とした直線区間です。右手に商業施設「なんばパークス」が見え、都会的な景観が広がるため、ペースを上げやすいでしょう。",
+        "latitude": 34.66862,
+        "longitude": 135.49173,
+        "elevation": 6.4,
+        "elevation_change": -1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 9.5,
+        "description": "千日前通を西進する区間です。左手に難波八阪神社が見え、なんばパークスやなんばHatchが近い繁華街を駆け抜けます。比較的平坦で走りやすい道が続きます。",
+        "latitude": 34.66849,
+        "longitude": 135.4866,
+        "elevation": 1.3,
+        "elevation_change": -5.1,
+        "aid": []
+      },
+      {
+        "distance_km": 10.0,
+        "description": "御堂筋を南下し、難波交差点のすぐ南。左手に高島屋、右手にマルイなど商業施設が並び、多くの応援で賑わう華やかなエリアです。道幅は広く走りやすいでしょう。",
+        "latitude": 34.66767,
+        "longitude": 135.48113,
+        "elevation": 1.2,
+        "elevation_change": -0.1,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 10.5,
+        "description": "大阪城公園の南外堀沿いを東進。左手に雄大な大阪城の石垣と堀、右手に森ノ宮駅方面の市街地が広がる平坦な区間です。大阪城公園内へのアプローチ地点となります。",
+        "latitude": 34.67068,
+        "longitude": 135.47941,
+        "elevation": -1.1,
+        "elevation_change": -2.3,
+        "aid": []
+      },
+      {
+        "distance_km": 11.0,
+        "description": "御堂筋を南下。左手に「なんばパークス」の緑豊かな外観、右手に南海難波駅周辺の商業施設が続く。都会の中心部を駆け抜ける、道幅の広い平坦な区間です。",
+        "latitude": 34.67496,
+        "longitude": 135.48097,
+        "elevation": 3.8,
+        "elevation_change": 4.9,
+        "aid": []
+      },
+      {
+        "distance_km": 11.5,
+        "description": "左手に京セラドーム大阪が見える難波津筋の直線区間です。千代崎橋を渡り終え、ドームの迫力を感じながら進む平坦で走りやすい区間です。",
+        "latitude": 34.67252,
+        "longitude": 135.48008,
+        "elevation": 3.3,
+        "elevation_change": -0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 12.0,
+        "description": "京セラドーム大阪の南東、千代崎橋を渡り終え、左手に木津川、右手にマンション群が続く直線区間です。沿道の応援も増え始める地点です。",
+        "latitude": 34.67243,
+        "longitude": 135.47561,
+        "elevation": 5.2,
+        "elevation_change": 1.9,
+        "aid": []
+      },
+      {
+        "distance_km": 12.5,
+        "description": "京セラドーム大阪を右手に望み、尻無川沿いを南下する平坦な直線区間です。阪神高速の高架下を走り、日差しを避けられることもあります。",
+        "latitude": 34.66906,
+        "longitude": 135.47196,
+        "elevation": 6.0,
+        "elevation_change": 0.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 13.0,
+        "description": "左手に尻無川、右手に京セラドーム大阪を見ながら、ドームの東側を南下する直線区間です。高架下で日差しが遮られ、比較的平坦で走りやすいでしょう。",
+        "latitude": 34.66682,
+        "longitude": 135.46748,
+        "elevation": -2.1,
+        "elevation_change": -8.1,
+        "aid": []
+      },
+      {
+        "distance_km": 13.5,
+        "description": "大正橋を渡り終え、京セラドーム大阪を左手に見ながら大正通を南下する直線区間。右手に商業施設が並び、平坦で走りやすい区間です。",
+        "latitude": 34.66729,
+        "longitude": 135.46858,
+        "elevation": 3.5,
+        "elevation_change": 5.6,
+        "aid": []
+      },
+      {
+        "distance_km": 14.0,
+        "description": "土佐堀通を東へ進む直線区間。左手にオフィスビルが立ち並び、西本町交差点が近づきます。平坦でペースを維持しやすい区間です。",
+        "latitude": 34.66986,
+        "longitude": 135.47274,
+        "elevation": 2.9,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 14.5,
+        "description": "道頓堀川を渡り終え、左手に川、右手に京セラドーム大阪が間近に見える地点です。比較的平坦な市街地を走ります。",
+        "latitude": 34.67253,
+        "longitude": 135.47664,
+        "elevation": 0.2,
+        "elevation_change": -2.7,
+        "aid": []
+      },
+      {
+        "distance_km": 15.0,
+        "description": "御堂筋を南下する直線区間。左右にオフィスビルが立ち並び、イチョウ並木が美しいビジネス街です。比較的平坦で走りやすい区間が続きます。",
+        "latitude": 34.66984,
+        "longitude": 135.47917,
+        "elevation": 1.3,
+        "elevation_change": 1.1,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 15.5,
+        "description": "堺筋を南下する平坦な直線区間です。左手に商業施設（なんばパークス・なんばCITY）、右手に日本橋筋商店街（でんでんタウン）が続き、新世界・通天閣方面へ向かう活気あるエリアです。",
+        "latitude": 34.66792,
+        "longitude": 135.48226,
+        "elevation": 6.3,
+        "elevation_change": 5.0,
+        "aid": []
+      },
+      {
+        "distance_km": 16.0,
+        "description": "千日前通を東進する平坦な区間です。左手に「なんばパークス」、右手に「ヤマダデンキLABI LIFE SELECTなんば」が見え、難波の活気ある繁華街を抜けます。沿道の応援も多い地点です。",
+        "latitude": 34.66851,
+        "longitude": 135.48754,
+        "elevation": 8.2,
+        "elevation_change": 1.9,
+        "aid": []
+      },
+      {
+        "distance_km": 16.5,
+        "description": "千日前通を東進し、日本橋交差点手前。左手に電気街「でんでんタウン」の賑わいが見え、応援も多い平坦な区間です。この後、堺筋へ向かいます。",
+        "latitude": 34.667,
+        "longitude": 135.49167,
+        "elevation": 4.2,
+        "elevation_change": -4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 17.0,
+        "description": "難波の千日前通を東進。左手に道具屋筋、右手にNGKや飲食店街が広がる繁華街です。沿道からの熱い声援がランナーを後押しする地点です。",
+        "latitude": 34.66254,
+        "longitude": 135.49034,
+        "elevation": 0.4,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 17.5,
+        "description": "千日前通を東進し、阪神高速の下をくぐります。右手に湊町リバープレイスが見え、道頓堀川を渡る直前の都市景観が広がります。",
+        "latitude": 34.65816,
+        "longitude": 135.49022,
+        "elevation": 5.0,
+        "elevation_change": 4.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 18.0,
+        "description": "千日前通を東進。左手に日本橋筋商店街（でんでんタウン入口）、右手に賑やかな繁華街が広がり、多くの応援がランナーを後押しします。",
+        "latitude": 34.65367,
+        "longitude": 135.49031,
+        "elevation": 2.2,
+        "elevation_change": -2.8,
+        "aid": []
+      },
+      {
+        "distance_km": 18.5,
+        "description": "南港大橋の長い下り坂を終え、平坦な道に戻る地点です。右手に港湾の景色が広がり、コースは大きく右カーブで北上へ向かいます。中盤のアップダウンを乗り越え、ペースを立て直すポイントです。",
+        "latitude": 34.64919,
+        "longitude": 135.49034,
+        "elevation": 3.5,
+        "elevation_change": 1.3,
+        "aid": []
+      },
+      {
+        "distance_km": 19.0,
+        "description": "御堂筋を南下し、難波の繁華街を抜ける地点です。左手に大型商業施設「なんばパークス」が見え、多くの応援が期待できるほぼ平坦な区間です。",
+        "latitude": 34.64466,
+        "longitude": 135.4902,
+        "elevation": 4.4,
+        "elevation_change": 0.9,
+        "aid": []
+      },
+      {
+        "distance_km": 19.5,
+        "description": "御堂筋を南下中。左手に大丸心斎橋店本館、右手に心斎橋筋商店街入口が見える賑やかなエリアです。沿道の応援も多く、コースは平坦で走りやすいでしょう。",
+        "latitude": 34.64012,
+        "longitude": 135.49016,
+        "elevation": 3.6,
+        "elevation_change": -0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 20.0,
+        "description": "南港通りを東へ進む平坦な区間です。南港大橋を渡り終え、左手に住之江公園の緑が見え始めます。広い直線道路でペースを維持しやすいでしょう。",
+        "latitude": 34.6359,
+        "longitude": 135.49127,
+        "elevation": 5.7,
+        "elevation_change": 2.1,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 20.5,
+        "description": "20.5km地点は、南港通りを西進する平坦な直線区間です。左手に広大な住之江公園が見え始め、地下鉄住之江公園駅が近い地点。後半戦に向けたペース維持が重要となります。",
+        "latitude": 34.63657,
+        "longitude": 135.49083,
+        "elevation": 4.7,
+        "elevation_change": -1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 21.0,
+        "description": "御堂筋の淀屋橋交差点付近。広々とした直線区間を南下中、ハーフ地点を迎えます。左手に大阪市役所や日本銀行大阪支店、右手にオフィスビル群が広がり、折り返し地点が間近です。",
+        "latitude": 34.64106,
+        "longitude": 135.49009,
+        "elevation": 4.5,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 21.5,
+        "description": "南港大橋を渡り終え、南港ポートタウンに入った直後の直線区間です。左右にオフィスビルが立ち並び、比較的平坦で走りやすいですが、風の影響を受けやすいことも。後半戦への準備区間となります。",
+        "latitude": 34.6454,
+        "longitude": 135.49023,
+        "elevation": 4.1,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 22.0,
+        "description": "22.0km地点 - 標高1.5m",
+        "latitude": 34.65007,
+        "longitude": 135.49025,
+        "elevation": 1.5,
+        "elevation_change": -2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 22.5,
+        "description": "南港通りを東進する平坦な直線コース。左手に広大な住之江公園が見え、視界が開けます。沿道からの応援も力になる地点です。",
+        "latitude": 34.65448,
+        "longitude": 135.49031,
+        "elevation": 5.1,
+        "elevation_change": 3.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 23.0,
+        "description": "御堂筋を南下し、難波の中心部へ。左手に高島屋大阪店が見え、多くの応援がランナーを後押しするフラットな直線区間です。",
+        "latitude": 34.6589,
+        "longitude": 135.49018,
+        "elevation": 4.4,
+        "elevation_change": -0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 23.5,
+        "description": "御堂筋を南下する広々とした直線区間です。右手に「なんばパークス」が見え、難波の繁華街が近い活気あるエリア。沿道からの応援も多く、ランナーを後押しします。",
+        "latitude": 34.66344,
+        "longitude": 135.49048,
+        "elevation": 1.2,
+        "elevation_change": -3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 24.0,
+        "description": "千日前通りを西進し、大正橋を渡り終える地点です。左手にOCAT、右手に阪神高速の高架が続く風景。京セラドームへ向かう緩やかな下り坂で、ペースを上げやすい区間です。",
+        "latitude": 34.66773,
+        "longitude": 135.49185,
+        "elevation": 5.3,
+        "elevation_change": 4.1,
+        "aid": []
+      },
+      {
+        "distance_km": 24.5,
+        "description": "24.5km地点は、中之島公園の北側、土佐堀通を東進する区間です。左手に中之島公園の緑、右手にオフィスビルが並びます。天神橋を渡り終えた直後で、比較的平坦な道が続きます。",
+        "latitude": 34.6673,
+        "longitude": 135.49682,
+        "elevation": 7.4,
+        "elevation_change": 2.1,
+        "aid": []
+      },
+      {
+        "distance_km": 25.0,
+        "description": "堺筋を南下。左手に通天閣が望め、新世界エリアの活気ある応援がランナーを後押しします。平坦なコースで、後半のペース維持が鍵となる地点です。",
+        "latitude": 34.6674,
+        "longitude": 135.50202,
+        "elevation": 13.1,
+        "elevation_change": 5.7,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 25.5,
+        "description": "25.5km地点 - 標高10.4m",
+        "latitude": 34.66704,
+        "longitude": 135.50742,
+        "elevation": 10.4,
+        "elevation_change": -2.7,
+        "aid": []
+      },
+      {
+        "distance_km": 26.0,
+        "description": "堺筋を南下し、日本橋交差点を過ぎた地点。左手に黒門市場の入り口、右手に日本橋電気街が広がる。直線で走りやすいが、疲労が蓄積し始める中盤の正念場です。",
+        "latitude": 34.66575,
+        "longitude": 135.51137,
+        "elevation": 12.2,
+        "elevation_change": 1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 26.5,
+        "description": "恵美須町交差点付近。日本橋筋を南下し、左折して通天閣方面へ向かう直前です。沿道には商店街が続き、応援も多いですが、疲労が蓄積し始める地点です。",
+        "latitude": 34.66121,
+        "longitude": 135.51092,
+        "elevation": 9.4,
+        "elevation_change": -2.8,
+        "aid": []
+      },
+      {
+        "distance_km": 27.0,
+        "description": "なんばパークスを左手に、南海難波駅・高島屋が右手に広がる千日前通。都市の活気と応援がランナーを後押しする平坦な区間です。",
+        "latitude": 34.65685,
+        "longitude": 135.51044,
+        "elevation": 5.6,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 27.5,
+        "description": "堺筋を南下。日本橋西交差点付近で、左手にでんでんタウンの南端が見えます。右は難波方面。平坦な直線で、終盤に向けてペースを維持したい地点です。",
+        "latitude": 34.65573,
+        "longitude": 135.51016,
+        "elevation": 9.4,
+        "elevation_change": 3.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 28.0,
+        "description": "堺筋を南下中。左手に日本橋の電気街、右手に道具屋筋が広がる商業エリアです。比較的平坦な大通りで、後半の勝負どころへ向かう区間です。",
+        "latitude": 34.66022,
+        "longitude": 135.51074,
+        "elevation": 8.2,
+        "elevation_change": -1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 28.5,
+        "description": "28.5km地点 - 標高8.6m",
+        "latitude": 34.66477,
+        "longitude": 135.51114,
+        "elevation": 8.6,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 29.0,
+        "description": "29.0km地点 - 標高20.7m",
+        "latitude": 34.66688,
+        "longitude": 135.51433,
+        "elevation": 20.7,
+        "elevation_change": 12.1,
+        "aid": []
+      },
+      {
+        "distance_km": 29.5,
+        "description": "堺筋を南下する平坦な直線区間。右手に「なんばパークス」や「なんばCITY」が見え、視界が開けています。30km手前で、疲労と戦いながらペースを維持する重要な地点です。",
+        "latitude": 34.66654,
+        "longitude": 135.51951,
+        "elevation": 26.4,
+        "elevation_change": 5.7,
+        "aid": []
+      },
+      {
+        "distance_km": 30.0,
+        "description": "谷町筋を北上する直線区間。左手に四天王寺の広大な敷地が見え始め、歴史的な雰囲気が漂います。疲労がピークに達する地点ですが、沿道の応援が力になります。",
+        "latitude": 34.6662,
+        "longitude": 135.52507,
+        "elevation": 19.4,
+        "elevation_change": -7.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 30.5,
+        "description": "勝山通りを東進する平坦な直線区間です。右手に勝山小学校、左手に住宅や商店が並びます。疲労が蓄積する30km台後半で、粘りが求められる地点です。",
+        "latitude": 34.6646,
+        "longitude": 135.52842,
+        "elevation": 8.0,
+        "elevation_change": -11.4,
+        "aid": []
+      },
+      {
+        "distance_km": 31.0,
+        "description": "堺筋を南下。左手に「なんばパークス」、右手に「ヤマダデンキLABI1なんば」が見える繁華街の南端です。応援が多く、平坦な直線でペースを維持しやすい区間です。",
+        "latitude": 34.66027,
+        "longitude": 135.52703,
+        "elevation": 17.0,
+        "elevation_change": 9.0,
+        "aid": []
+      },
+      {
+        "distance_km": 31.5,
+        "description": "堺筋を南下する日本橋（にっぽんばし）の電気街エリア。左手にアニメショップや電気店、右手に南海難波駅方面の商業施設が並び、賑やかな街並みがランナーを鼓舞します。",
+        "latitude": 34.65605,
+        "longitude": 135.52566,
+        "elevation": 14.6,
+        "elevation_change": -2.4,
+        "aid": []
+      },
+      {
+        "distance_km": 32.0,
+        "description": "あべの筋を北上する平坦な直線区間です。阪堺電車と並走し、沿道には商店や住宅が続きます。少し先に「あべのハルカス」が見え始め、沿道の応援も力になるでしょう。",
+        "latitude": 34.65593,
+        "longitude": 135.52141,
+        "elevation": 10.8,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 32.5,
+        "description": "難波八阪神社の南東、日本橋筋を南下する区間です。頭上を阪神高速が走り、左手には商業ビルが並びます。30kmを過ぎ、疲労が蓄積する平坦な道です。",
+        "latitude": 34.65481,
+        "longitude": 135.5184,
+        "elevation": 19.1,
+        "elevation_change": 8.3,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 33.0,
+        "description": "堺筋を南下し、恵美須町交差点付近。右手に通天閣と新世界エリアが見え、沿道の応援が力強い。終盤の頑張りどころです。",
+        "latitude": 34.65351,
+        "longitude": 135.51834,
+        "elevation": 14.8,
+        "elevation_change": -4.3,
+        "aid": []
+      },
+      {
+        "distance_km": 33.5,
+        "description": "勝山通りを西進する平坦な直線区間。左手に四天王寺の広大な敷地が広がり、歴史ある街並みの中を進みます。疲労が蓄積する後半戦です。",
+        "latitude": 34.65636,
+        "longitude": 135.52029,
+        "elevation": 18.9,
+        "elevation_change": 4.1,
+        "aid": []
+      },
+      {
+        "distance_km": 34.0,
+        "description": "玉造筋を北上し、森ノ宮駅前を過ぎた地点。左手に大阪城公園の緑が広がり、ゴールへの期待が高まります。右は森ノ宮駅周辺の商業施設。ここから公園内へ向かう直前です。",
+        "latitude": 34.65488,
+        "longitude": 135.52533,
+        "elevation": 11.0,
+        "elevation_change": -7.9,
+        "aid": []
+      },
+      {
+        "distance_km": 34.5,
+        "description": "谷町筋を北上する緩やかな下り坂。左手に四天王寺の歴史ある風景が広がり、終盤の疲労困憊のランナーを鼓舞する区間です。",
+        "latitude": 34.65445,
+        "longitude": 135.53068,
+        "elevation": 8.0,
+        "elevation_change": -3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 35.0,
+        "description": "森ノ宮交差点付近。左に森ノ宮キューズモールBASE、右にJR森ノ宮駅。大阪城公園への最後のカーブを曲がる地点で、フィニッシュまで残り7km。",
+        "latitude": 34.65409,
+        "longitude": 135.53615,
+        "elevation": 6.4,
+        "elevation_change": -1.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 35.5,
+        "description": "中央大通りを西進する平坦な直線区間です。左手に大阪城公園の緑、右手にビル群が広がり、森ノ宮駅前を過ぎたあたり。終盤の疲労と戦いながら、ゴールへ向かう重要な地点です。",
+        "latitude": 34.65445,
+        "longitude": 135.54088,
+        "elevation": 6.0,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 36.0,
+        "description": "南港大橋を越え、左手にATC、右手にWTCコスモタワーが見える平坦な直線です。ゴールまで残り6kmの終盤で、海風がランナーを試す地点となります。",
+        "latitude": 34.65882,
+        "longitude": 135.54144,
+        "elevation": 4.9,
+        "elevation_change": -1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 36.5,
+        "description": "JR環状線の高架をくぐり、玉造筋を南下する地点です。左手に森ノ宮キューズモールBASE、右手に大阪城公園を望みます。終盤の疲労がピークに達する頃、平坦な道が続きます。",
+        "latitude": 34.66331,
+        "longitude": 135.54209,
+        "elevation": 8.9,
+        "elevation_change": 4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 37.0,
+        "description": "森ノ宮交差点を北上、左手に大阪城公園の緑が広がり、右手にJR森ノ宮駅が見えます。ゴールまで残り5kmを切り、疲労困憊のランナーを応援が後押しする地点です。",
+        "latitude": 34.66771,
+        "longitude": 135.5427,
+        "elevation": 10.0,
+        "elevation_change": 1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 37.5,
+        "description": "大阪城公園内、極楽橋手前。右手に大阪城天守閣が間近に迫り、ゴールへの期待が高まる地点です。観客の声援も力になります。",
+        "latitude": 34.67215,
+        "longitude": 135.54331,
+        "elevation": 4.4,
+        "elevation_change": -5.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 38.0,
+        "description": "中央大通りを西進。左手に大阪城公園の緑が広がり、右手にビル群。ゴールまで残り4km、疲労困憊の中、精神力が試される平坦な直線区間です。",
+        "latitude": 34.67667,
+        "longitude": 135.54391,
+        "elevation": 4.4,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 38.5,
+        "description": "大阪城公園内、大阪城音楽堂の南側を通過。左手に音楽堂、右手に大阪城ホールが見え、ゴールまで残り約3.7kmの平坦な終盤区間です。",
+        "latitude": 34.68116,
+        "longitude": 135.54464,
+        "elevation": 7.7,
+        "elevation_change": 3.3,
+        "aid": []
+      },
+      {
+        "distance_km": 39.0,
+        "description": "大阪マラソンでは、この地点は大阪城公園内。フィニッシュまで残り約3kmで、左手に大阪城が見え始めます。最後の力を振り絞るランナーへ、熱い応援が送られる区間です。",
+        "latitude": 34.68559,
+        "longitude": 135.54514,
+        "elevation": 5.4,
+        "elevation_change": -2.3,
+        "aid": []
+      },
+      {
+        "distance_km": 39.5,
+        "description": "大阪城公園内、ゴールまで残り約2.7km地点。左手に大阪城ホールが見え、右手に広がる木々の中を走ります。緩やかなカーブを抜けると、いよいよゴールが近づく高揚感に包まれるでしょう。",
+        "latitude": 34.69007,
+        "longitude": 135.54573,
+        "elevation": 1.3,
+        "elevation_change": -4.1,
+        "aid": []
+      },
+      {
+        "distance_km": 40.0,
+        "description": "大阪城公園内、内堀沿いの平坦な道です。左手に雄大な内堀と石垣、右手に緑豊かな公園が広がり、フィニッシュまで残り2km強。最後の力を振り絞る地点です。",
+        "latitude": 34.69373,
+        "longitude": 135.54517,
+        "elevation": -0.3,
+        "elevation_change": -1.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 40.5,
+        "description": "大阪城公園内、フィニッシュまで残り約1.7kmの緩やかな上り坂です。左手に森ノ宮噴水、右手に緑豊かな公園が広がり、熱い応援がランナーを後押しする最終盤です。",
+        "latitude": 34.69326,
+        "longitude": 135.53978,
+        "elevation": 3.3,
+        "elevation_change": 3.6,
+        "aid": []
+      },
+      {
+        "distance_km": 41.0,
+        "description": "大阪城公園内、大阪城ホールを左手に見ながらフィニッシュへ向かう最後の直線です。多くの観客の声援が力になる、感動的なラストスパート区間。ゴールまで残り1.195km。",
+        "latitude": 34.69205,
+        "longitude": 135.53466,
+        "elevation": 12.8,
+        "elevation_change": 9.5,
+        "aid": []
+      },
+      {
+        "distance_km": 41.5,
+        "description": "大阪城公園内、フィニッシュまで残りわずか。左手に大阪城の石垣、右手に大阪城音楽堂方面の緑地が広がる。平坦な直線で、多くの応援がランナーを後押しする、最後の力を振り絞る区間です。",
+        "latitude": 34.69209,
+        "longitude": 135.53009,
+        "elevation": 13.3,
+        "elevation_change": 0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 42.0,
+        "description": "ゴール直前、大阪城公園内。左手に雄大な大阪城を望み、最後の力を振り絞る地点です。緩やかなカーブを曲がり、ゴールゲートが間近に迫る感動的な区間です。",
+        "latitude": 34.69108,
+        "longitude": 135.52567,
+        "elevation": 6.4,
+        "elevation_change": -6.9,
+        "aid": []
+      },
+      {
+        "distance_km": 42.5,
+        "description": "大阪城公園内、大阪城ホールを右手に、フィニッシュへ向かう最後の直線区間です。左手奥に大阪城を望み、多くの声援がランナーを後押しする感動のゴール直前です。",
+        "latitude": 34.68884,
+        "longitude": 135.52372,
+        "elevation": 13.4,
+        "elevation_change": 7.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 42.195,
+        "description": "大阪城公園内、太陽の広場付近がゴール地点です。左手に大阪城を望み、多くの観客の声援に包まれながらフィニッシュ。感動と達成感に満ちた瞬間です。",
+        "latitude": 34.69064,
+        "longitude": 135.52379,
+        "elevation": 8.4,
+        "elevation_change": -5.0,
+        "aid": []
+      }
+    ]
+  },
+  "tokyo_marathon_2026": {
+    "race_name": "東京マラソン2026",
+    "race_date": "2026-03-01",
+    "start_time": "09:00",
+    "description": "都心の名所（東京駅・丸の内、銀座、浅草、東京ビッグサイト等）を結ぶ東京の象徴的コース。フラット基調だが橋や折返しで変化があり、大規模な交通規制と観衆の多さが特徴。",
+    "gpx_url": "https://storage.googleapis.com/future-run-bucket-cloudstorage/conf/gpx/tokyo_marathon_2026.gpx",
+    "total_distance": 42.195,
+    "interval_km": 0.5,
+    "course_points": [
+      {
+        "distance_km": 0.0,
+        "description": "東京都庁第一本庁舎前がスタート地点。都庁を背に、広々とした新宿中央通りを東へ向かって走り出します。序盤は緩やかな下り坂で、ランナーは勢いよくスタートを切ります。",
+        "latitude": 35.689939,
+        "longitude": 139.692341,
+        "elevation": 55.0,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 0.5,
+        "description": "スタート直後、左手に新宿中央公園、右手に東京都庁第一本庁舎を見ながら、都庁通りを北上する地点。高層ビル群に囲まれた大通りで、まだランナーが密集しています。",
+        "latitude": 35.688415,
+        "longitude": 139.693946,
+        "elevation": 33.2,
+        "elevation_change": -21.8,
+        "aid": []
+      },
+      {
+        "distance_km": 1.0,
+        "description": "スタート直後の都庁通りを東進。左手に新宿中央公園、右手に都庁第二本庁舎を見ながら、緩やかな下り坂を駆け抜ける区間です。序盤のペースを掴みましょう。",
+        "latitude": 35.69244,
+        "longitude": 139.693818,
+        "elevation": 28.7,
+        "elevation_change": -4.5,
+        "aid": []
+      },
+      {
+        "distance_km": 1.5,
+        "description": "新宿警察署を左手に見ながら、緩やかな下り坂を進む区間です。右手には新宿の高層ビル群が広がり、都心のダイナミックな景色を楽しめます。",
+        "latitude": 35.693488,
+        "longitude": 139.698493,
+        "elevation": 52.5,
+        "elevation_change": 23.8,
+        "aid": []
+      },
+      {
+        "distance_km": 2.0,
+        "description": "新宿中央公園南交差点直後、甲州街道を東へ。左手に新宿中央公園、右手に高層ビル群が広がる緩やかな下り坂。スタート直後の混雑が続く地点です。",
+        "latitude": 35.692883,
+        "longitude": 139.703873,
+        "elevation": 52.0,
+        "elevation_change": -0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 2.5,
+        "description": "新宿通りを東へ直進する区間。左手に伊勢丹新宿店、右手に新宿アルタが見える繁華街です。スタート直後の混雑が続く中、都会の活気を感じられます。",
+        "latitude": 35.691806,
+        "longitude": 139.709059,
+        "elevation": 48.5,
+        "elevation_change": -3.5,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 3.0,
+        "description": "3.0km地点 - 標高46.5m",
+        "latitude": 35.691328,
+        "longitude": 139.71469,
+        "elevation": 46.5,
+        "elevation_change": -2.0,
+        "aid": []
+      },
+      {
+        "distance_km": 3.5,
+        "description": "3.5km地点 - 標高33.6m",
+        "latitude": 35.691957,
+        "longitude": 139.720252,
+        "elevation": 33.6,
+        "elevation_change": -12.9,
+        "aid": []
+      },
+      {
+        "distance_km": 4.0,
+        "description": "靖国通りを東へ進む緩やかな下り坂。左手に靖国神社の大鳥居が見え始め、歴史的な景観が広がる。右には日本武道館方面への交差点が見えます。",
+        "latitude": 35.692188,
+        "longitude": 139.72555,
+        "elevation": 27.9,
+        "elevation_change": -5.7,
+        "aid": []
+      },
+      {
+        "distance_km": 4.5,
+        "description": "日比谷通りを南下する直線区間です。左手に帝国劇場、右手に日比谷公園が広がり、開放感があります。序盤のペースを掴むのに最適な地点です。",
+        "latitude": 35.691144,
+        "longitude": 139.730872,
+        "elevation": 24.7,
+        "elevation_change": -3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 5.0,
+        "description": "5.0km地点 - 標高21.8m",
+        "latitude": 35.692783,
+        "longitude": 139.735969,
+        "elevation": 21.8,
+        "elevation_change": -2.9,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 5.5,
+        "description": "5.5km地点は飯田橋交差点付近。外堀通りを東進し、飯田橋駅を左手に見ながら緩やかな下り坂を進みます。神田川を渡り、外濠公園の緑が広がる区間です。",
+        "latitude": 35.696293,
+        "longitude": 139.739306,
+        "elevation": 19.2,
+        "elevation_change": -2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 6.0,
+        "description": "皇居大手濠を左手に、大手町の高層ビル群を右手に望む直線区間。都心のビジネス街を駆け抜ける、広々とした走りやすい道です。",
+        "latitude": 35.700015,
+        "longitude": 139.742371,
+        "elevation": 16.5,
+        "elevation_change": -2.7,
+        "aid": []
+      },
+      {
+        "distance_km": 6.5,
+        "description": "飯田橋駅手前、外堀通りを南下。左手に飯田橋サクラテラス、右手に飯田橋プラーノなどビル群が続く。緩やかな下り坂でペースを上げやすい区間。応援も多い。",
+        "latitude": 35.703084,
+        "longitude": 139.746298,
+        "elevation": 8.5,
+        "elevation_change": -8.0,
+        "aid": []
+      },
+      {
+        "distance_km": 7.0,
+        "description": "皇居東御苑を左手に見ながら内堀通りを北上。神田橋交差点手前で、この後右折し日本橋方面へ向かいます。オフィス街で応援も増え始める地点です。",
+        "latitude": 35.702896,
+        "longitude": 139.751727,
+        "elevation": 21.5,
+        "elevation_change": 13.0,
+        "aid": []
+      },
+      {
+        "distance_km": 7.5,
+        "description": "神保町交差点手前、靖国通りを東進する区間です。左手に古書店街、右手に専修大学など大学群が広がり、比較的平坦でペースを維持しやすいでしょう。",
+        "latitude": 35.700635,
+        "longitude": 139.755679,
+        "elevation": 12.1,
+        "elevation_change": -9.4,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 8.0,
+        "description": "日比谷交差点を左折し晴海通りへ。左手に日比谷公園、右手に帝国ホテルや日生劇場を見ながら銀座方面へ向かう緩やかな下り坂。まだ集団走行が続く地点です。",
+        "latitude": 35.69664,
+        "longitude": 139.757886,
+        "elevation": 14.7,
+        "elevation_change": 2.6,
+        "aid": []
+      },
+      {
+        "distance_km": 8.5,
+        "description": "秋葉原電気街を抜け、中央通りを北上。神田明神下交差点付近で、左手に神田明神の鳥居が見え始める。比較的平坦な直線コースです。",
+        "latitude": 35.694816,
+        "longitude": 139.762409,
+        "elevation": 21.0,
+        "elevation_change": 6.3,
+        "aid": []
+      },
+      {
+        "distance_km": 9.0,
+        "description": "大手町交差点手前、高層ビル群が立ち並ぶビジネス街。左手に大手町タワー、右手に日経新聞本社ビルが見え、コースは平坦で走りやすい区間です。",
+        "latitude": 35.695506,
+        "longitude": 139.767628,
+        "elevation": 19.9,
+        "elevation_change": -1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 9.5,
+        "description": "皇居東御苑の北側を東進する平坦な区間です。左手に皇居の緑、右手に大手町の高層ビル群が広がり、神田橋交差点が近く、この先は日本橋方面へ向かいます。",
+        "latitude": 35.69803,
+        "longitude": 139.771105,
+        "elevation": 22.1,
+        "elevation_change": 2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 10.0,
+        "description": "中央通りを北上する直線区間。神田駅を過ぎ、神田明神下交差点へ向かう。オフィスビルが立ち並ぶビジネス街で、比較的平坦なためペースを維持しやすい。",
+        "latitude": 35.702535,
+        "longitude": 139.771634,
+        "elevation": 23.5,
+        "elevation_change": 1.4,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 10.5,
+        "description": "蔵前橋通りを東進し、JR高架をくぐった直後。左手に神田明神の鳥居が見え始め、神田明神下交差点へ向かう平坦な区間です。",
+        "latitude": 35.70696,
+        "longitude": 139.772694,
+        "elevation": 18.9,
+        "elevation_change": -4.6,
+        "aid": []
+      },
+      {
+        "distance_km": 11.0,
+        "description": "昭和通りを北上する平坦な直線区間です。オフィスビルが立ち並び、左手には秋葉原の賑わいが近いエリア。序盤でペースを維持しやすい区間です。",
+        "latitude": 35.704149,
+        "longitude": 139.771974,
+        "elevation": 12.7,
+        "elevation_change": -6.2,
+        "aid": []
+      },
+      {
+        "distance_km": 11.5,
+        "description": "神田橋交差点を右折し、日本橋川沿いを東へ進む平坦な区間。首都高の高架下を走り、左手に川、右手にオフィスビルが連なります。",
+        "latitude": 35.69963,
+        "longitude": 139.771428,
+        "elevation": 10.5,
+        "elevation_change": -2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 12.0,
+        "description": "蔵前橋通りを東へ直進する平坦な区間です。左手に隅田川と蔵前橋、右手にオフィスビルが並び、浅草方面へ向かいます。",
+        "latitude": 35.695276,
+        "longitude": 139.770381,
+        "elevation": 19.9,
+        "elevation_change": 9.4,
+        "aid": []
+      },
+      {
+        "distance_km": 12.5,
+        "description": "日本橋を越え、中央通りを北上中。右手に三越本店、左手にコレド室町が広がるオフィス街で、緩やかな上り坂が始まります。",
+        "latitude": 35.691039,
+        "longitude": 139.772029,
+        "elevation": 23.6,
+        "elevation_change": 3.7,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 13.0,
+        "description": "日本橋を渡り終え、歴史ある日本橋川沿いを東へ。左手に日本橋川、右手にオフィスビルが並ぶ緩やかなカーブ区間です。",
+        "latitude": 35.686684,
+        "longitude": 139.773773,
+        "elevation": 29.0,
+        "elevation_change": 5.4,
+        "aid": []
+      },
+      {
+        "distance_km": 13.5,
+        "description": "日本橋を渡り終え、江戸通りを浅草方面へ向かう緩やかな上り坂です。右手にコレド室町などの商業施設、左手にオフィスビルが並び、歴史と現代が融合した街並みの中を進みます。",
+        "latitude": 35.682489,
+        "longitude": 139.774084,
+        "elevation": 26.5,
+        "elevation_change": -2.5,
+        "aid": []
+      },
+      {
+        "distance_km": 14.0,
+        "description": "日比谷公園の北東角、内堀通りを南下する地点です。左手に広大な日比谷公園、右手に帝国ホテルや日生劇場が並ぶ都心の景観。緩やかな下り坂でペースを上げやすい区間です。",
+        "latitude": 35.680524,
+        "longitude": 139.778954,
+        "elevation": 20.6,
+        "elevation_change": -5.9,
+        "aid": []
+      },
+      {
+        "distance_km": 14.5,
+        "description": "14.5km地点は、日本橋を過ぎ永代通りを東進。茅場町交差点手前のビジネス街で、右手に東京証券取引所が見える平坦な直線路です。応援も多く、まだ集団で走りやすい区間です。",
+        "latitude": 35.682904,
+        "longitude": 139.782528,
+        "elevation": 12.7,
+        "elevation_change": -7.9,
+        "aid": []
+      },
+      {
+        "distance_km": 15.0,
+        "description": "日本橋を過ぎ、永代通りを東へ。左手に日本橋川、右手に兜町のオフィスビル群が広がる平坦な直線区間。歴史とビジネスが交錯するエリアです。",
+        "latitude": 35.685288,
+        "longitude": 139.78729,
+        "elevation": 12.5,
+        "elevation_change": -0.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 15.5,
+        "description": "日本橋を過ぎ、日本橋川沿いの江戸橋付近。左手に歴史ある日本橋川、右手にオフィスビルが並ぶ平坦な区間です。",
+        "latitude": 35.688791,
+        "longitude": 139.785822,
+        "elevation": 17.7,
+        "elevation_change": 5.2,
+        "aid": []
+      },
+      {
+        "distance_km": 16.0,
+        "description": "永代通りを東進する平坦な直線区間。日本橋川を渡り終え、茅場町駅へ向かいます。左手に証券会社などのオフィスビルが並び、都市景観の中を駆け抜けます。",
+        "latitude": 35.69322,
+        "longitude": 139.784949,
+        "elevation": 16.1,
+        "elevation_change": -1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 16.5,
+        "description": "神田明神下交差点付近。秋葉原電気街の北端を通過し、左手に電気街の活気を感じながら中央通りを北上する直線区間です。浅草へ向かう緩やかな上り坂の始まりです。",
+        "latitude": 35.697491,
+        "longitude": 139.786363,
+        "elevation": 15.1,
+        "elevation_change": -1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 17.0,
+        "description": "駒形橋を渡り終え、雷門通りへ。右手に浅草雷門が見え始め、観光客で賑わう浅草の雰囲気を味わえます。この後、吾妻橋方面へ左折します。",
+        "latitude": 35.701478,
+        "longitude": 139.789041,
+        "elevation": 13.2,
+        "elevation_change": -1.9,
+        "aid": []
+      },
+      {
+        "distance_km": 17.5,
+        "description": "日本橋を渡り、左手に歴史ある日本橋三越本店を見ながら進む平坦な区間です。日本橋川沿いの美しい街並みと、多くの応援がランナーを後押しします。",
+        "latitude": 35.704708,
+        "longitude": 139.792599,
+        "elevation": 18.1,
+        "elevation_change": 4.9,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 18.0,
+        "description": "蔵前橋通りを東進し、蔵前一丁目交差点を右折し清澄通りへ。左手に蔵前郵便局、右折後は蔵前小学校が近い。市街地で応援も期待できる地点です。",
+        "latitude": 35.708491,
+        "longitude": 139.795803,
+        "elevation": 16.9,
+        "elevation_change": -1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 18.5,
+        "description": "浅草雷門を過ぎ、隅田川沿いを南下するフラットな直線コース。左手に隅田川、右手に駒形橋のたもとを通過します。遠くにスカイツリーも望めます。",
+        "latitude": 35.709643,
+        "longitude": 139.796883,
+        "elevation": 13.3,
+        "elevation_change": -3.6,
+        "aid": []
+      },
+      {
+        "distance_km": 19.0,
+        "description": "皇居の東側、内堀通りを南下する地点です。左手に平川濠、右手に大手町の高層ビル群が広がり、緩やかな下り坂でペースを上げやすい区間です。",
+        "latitude": 35.705835,
+        "longitude": 139.793983,
+        "elevation": 28.4,
+        "elevation_change": 15.1,
+        "aid": []
+      },
+      {
+        "distance_km": 19.5,
+        "description": "駒形橋を渡り終え、浅草通りを西へ進む地点です。左手に駒形堂、右手にアサヒビール本社ビル（金の炎）が見え、浅草の観光中心地で多くの観客の声援が力になります。",
+        "latitude": 35.702489,
+        "longitude": 139.790193,
+        "elevation": 13.5,
+        "elevation_change": -14.9,
+        "aid": []
+      },
+      {
+        "distance_km": 20.0,
+        "description": "蔵前一丁目交差点付近。浅草の賑わいを抜け、江戸通りを南下する直線区間です。左手に蔵前警察署、右手にオフィスビルが並び、比較的平坦で走りやすい区間です。",
+        "latitude": 35.701012,
+        "longitude": 139.793371,
+        "elevation": 4.0,
+        "elevation_change": -9.5,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 20.5,
+        "description": "新大橋通りを東進し、首都高速箱崎ジャンクションの下をくぐる直線区間。オフィスビルが立ち並び、20kmを過ぎて疲労が出始める頃。ペース維持が重要です。",
+        "latitude": 35.698786,
+        "longitude": 139.797275,
+        "elevation": 13.5,
+        "elevation_change": 9.5,
+        "aid": []
+      },
+      {
+        "distance_km": 21.0,
+        "description": "両国橋を渡り終え、清澄通りに入った直後です。左手に江戸東京博物館、右手にJR両国駅方面が見えます。下町情緒あふれる平坦な区間で、ここから後半戦が本格化します。",
+        "latitude": 35.694202,
+        "longitude": 139.797698,
+        "elevation": 9.7,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 21.5,
+        "description": "門前仲町交差点手前、永代通りを東進する地点です。左手に富岡八幡宮の鳥居、右手に深川不動堂の参道入口が見え、歴史ある門前町の活気を感じられます。",
+        "latitude": 35.689888,
+        "longitude": 139.798096,
+        "elevation": 10.1,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 22.0,
+        "description": "永代通りを西進。右手に首都高速箱崎ジャンクションの構造物、左手はオフィスビルが並ぶビジネス街です。比較的平坦で走りやすい直線区間が続きます。",
+        "latitude": 35.685304,
+        "longitude": 139.798519,
+        "elevation": 9.8,
+        "elevation_change": -0.3,
+        "aid": []
+      },
+      {
+        "distance_km": 22.5,
+        "description": "門前仲町駅を過ぎ、清澄通りを北上する区間です。左手に商店、右手にマンションが並ぶ市街地を走ります。沿道からの熱い応援が力になる、比較的平坦な区間です。",
+        "latitude": 35.680948,
+        "longitude": 139.79896,
+        "elevation": 7.1,
+        "elevation_change": -2.7,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 23.0,
+        "description": "箱崎ジャンクションの地下トンネルを通過する地点です。右手に東京シティエアターミナルが見えるビル街で、トンネルの出入り口でややアップダウンを感じます。",
+        "latitude": 35.676838,
+        "longitude": 139.796961,
+        "elevation": 6.5,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 23.5,
+        "description": "浅草からの折り返し後、日本橋を渡り終え中央通りを南下。左手に日本橋高島屋S.C.本館、右手にコレド日本橋が見える平坦な区間です。銀座方面へ向かいます。",
+        "latitude": 35.67266,
+        "longitude": 139.795147,
+        "elevation": 8.1,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 24.0,
+        "description": "永代通りを東進。箱崎ジャンクションの複雑な高架下を通過する区間で、やや薄暗く視界が遮られます。右手に日本橋箱崎郵便局、左手に箱崎ターミナルビルが見えます。",
+        "latitude": 35.670347,
+        "longitude": 139.799491,
+        "elevation": 4.4,
+        "elevation_change": -3.7,
+        "aid": []
+      },
+      {
+        "distance_km": 24.5,
+        "description": "永代通りを東進し、首都高速箱崎ジャンクションを通過する地点です。高架下で日差しが遮られ、左右にオフィスビルが並ぶ平坦な直線区間が続きます。",
+        "latitude": 35.672687,
+        "longitude": 139.795007,
+        "elevation": 7.8,
+        "elevation_change": 3.4,
+        "aid": []
+      },
+      {
+        "distance_km": 25.0,
+        "description": "永代通りを東進し、首都高速箱崎ジャンクションの巨大な構造物の下を通過します。周囲はオフィスビルが立ち並び、コースは平坦で直線です。",
+        "latitude": 35.676858,
+        "longitude": 139.796862,
+        "elevation": 7.0,
+        "elevation_change": -0.8,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 25.5,
+        "description": "永代通りを西進、箱崎ジャンクションの高架下を通過する平坦な直線。左手にオフィスビル群、右手に首都高の高架が続く。やや日陰になることもあり、ランナーはペースを維持しやすい区間です。",
+        "latitude": 35.680976,
+        "longitude": 139.798876,
+        "elevation": 7.4,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 26.0,
+        "description": "門前仲町交差点。永代通りから清澄通りへ左折し、富岡八幡宮を右手に望む。沿道応援も多く、後半の勝負どころとなる地点です。",
+        "latitude": 35.685322,
+        "longitude": 139.798429,
+        "elevation": 10.1,
+        "elevation_change": 2.7,
+        "aid": []
+      },
+      {
+        "distance_km": 26.5,
+        "description": "永代通りを東進。箱崎ジャンクションを抜け、左手に首都高の高架、右手にオフィスビルが並ぶ区間です。視界は開けるものの、高架の圧迫感も感じるでしょう。疲労が本格化する地点です。",
+        "latitude": 35.689771,
+        "longitude": 139.798021,
+        "elevation": 10.4,
+        "elevation_change": 0.3,
+        "aid": []
+      },
+      {
+        "distance_km": 27.0,
+        "description": "蔵前橋通りを東進し、蔵前橋の手前で緩やかな上り坂が始まります。左手に隅田川と蔵前橋が見え、いよいよ橋を渡る区間へ。",
+        "latitude": 35.694356,
+        "longitude": 139.797601,
+        "elevation": 8.9,
+        "elevation_change": -1.5,
+        "aid": []
+      },
+      {
+        "distance_km": 27.5,
+        "description": "27.5km地点 - 標高13.0m",
+        "latitude": 35.699008,
+        "longitude": 139.797169,
+        "elevation": 13.0,
+        "elevation_change": 4.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 28.0,
+        "description": "28.0km地点は永代通りを東進中。左手に広大な木場公園の緑地が広がり始め、視覚的にリフレッシュできる区間です。右側はオフィスビルが続き、終盤に向けてのエネルギー補給に集中しやすいでしょう。",
+        "latitude": 35.700976,
+        "longitude": 139.79324,
+        "elevation": 4.9,
+        "elevation_change": -8.1,
+        "aid": []
+      },
+      {
+        "distance_km": 28.5,
+        "description": "駒形橋を渡り終え、浅草雷門へ左折する地点。右手にスカイツリー、左手に雷門が近づき、観光客の熱い応援がランナーを後押しします。",
+        "latitude": 35.700619,
+        "longitude": 139.788587,
+        "elevation": 18.6,
+        "elevation_change": 13.7,
+        "aid": []
+      },
+      {
+        "distance_km": 29.0,
+        "description": "日本橋を渡り終え、日本橋川沿いを北上する平坦な区間です。左手に歴史ある日本橋三越本店、右手に日本橋川の景観が広がり、都心の歴史的な街並みを感じられます。",
+        "latitude": 35.696572,
+        "longitude": 139.785932,
+        "elevation": 11.5,
+        "elevation_change": -7.1,
+        "aid": []
+      },
+      {
+        "distance_km": 29.5,
+        "description": "日本橋交差点付近。歴史ある日本橋を渡り終え、左手に日本橋三越本店、右手に日本橋川が見える地点です。後半の疲労が蓄積する中、沿道の熱い応援が力になります。",
+        "latitude": 35.692207,
+        "longitude": 139.784973,
+        "elevation": 16.6,
+        "elevation_change": 5.1,
+        "aid": []
+      },
+      {
+        "distance_km": 30.0,
+        "description": "佃大橋を下り終え、永代通りへ向かう地点。左手に隅田川、右手に佃のリバーシティ21高層マンション群が広がる。橋のアップダウンを終え、疲労がピークに達する中、平坦路へ移行する。",
+        "latitude": 35.688016,
+        "longitude": 139.78643,
+        "elevation": 15.3,
+        "elevation_change": -1.3,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 30.5,
+        "description": "日本橋交差点、日本橋三越本店前。日本橋を渡り、中央通りへ右折する地点です。右手に三越本店、左手に歴史ある日本橋の景観が広がり、多くの応援がランナーを後押しします。",
+        "latitude": 35.684711,
+        "longitude": 139.786394,
+        "elevation": 10.4,
+        "elevation_change": -4.9,
+        "aid": []
+      },
+      {
+        "distance_km": 31.0,
+        "description": "31.0km地点は、日本橋を過ぎ、中央通りを銀座方面へ南下する直線区間です。左手に日本橋三越本店、右手にコレド日本橋が見えます。フィニッシュへ向かう後半の平坦な道で、沿道の応援も多いでしょう。",
+        "latitude": 35.682353,
+        "longitude": 139.781782,
+        "elevation": 19.0,
+        "elevation_change": 8.6,
+        "aid": []
+      },
+      {
+        "distance_km": 31.5,
+        "description": "銀座の中心、中央通りを南下する区間です。左手に銀座三越、右手に和光本館が見え始め、沿道の熱い応援がランナーを後押しします。比較的平坦で走りやすい直線コースです。",
+        "latitude": 35.680715,
+        "longitude": 139.778124,
+        "elevation": 21.2,
+        "elevation_change": 2.2,
+        "aid": []
+      },
+      {
+        "distance_km": 32.0,
+        "description": "日本橋を渡り終え、中央通りを南下する地点。左手に日本橋三越本店、右手に日本橋高島屋が見え、歴史ある街並みが広がります。終盤の平坦な直線区間です。",
+        "latitude": 35.681859,
+        "longitude": 139.773345,
+        "elevation": 28.5,
+        "elevation_change": 7.3,
+        "aid": []
+      },
+      {
+        "distance_km": 32.5,
+        "description": "銀座中央通りを北上中。左手に銀座三越、右手に和光本館が見え、華やかな街並みと多くの応援がランナーを後押しします。疲労がピークに達する地点ですが、平坦で走りやすいです。",
+        "latitude": 35.678033,
+        "longitude": 139.770869,
+        "elevation": 20.2,
+        "elevation_change": -8.3,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 33.0,
+        "description": "京橋駅付近、中央通りを日本橋へ向かう直線区間です。右手に京橋エドグラン、左手に明治屋京橋ビルが並びます。平坦で走りやすいですが、終盤の疲労と戦う正念場です。",
+        "latitude": 35.674054,
+        "longitude": 139.767925,
+        "elevation": 23.4,
+        "elevation_change": 3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 33.5,
+        "description": "昭和通り沿い、京橋駅近くの商業エリアです。左手に銀座東武ホテル、右手にオフィスビルが並びます。直線的なコースで、疲労がピークに達する地点ですが、応援も期待できるでしょう。",
+        "latitude": 35.671935,
+        "longitude": 139.76418,
+        "elevation": 21.9,
+        "elevation_change": -1.5,
+        "aid": []
+      },
+      {
+        "distance_km": 34.0,
+        "description": "銀座中央通りを南下。右手に和光本館の時計台、左手に三越銀座店が見え、華やかな銀座の景色が広がる。この後、銀座四丁目交差点を左折する直前の地点で、終盤の疲労を癒す景色が広がります。",
+        "latitude": 35.674761,
+        "longitude": 139.759667,
+        "elevation": 16.3,
+        "elevation_change": -5.6,
+        "aid": []
+      },
+      {
+        "distance_km": 34.5,
+        "description": "34.5km地点は、銀座四丁目交差点を過ぎ、中央通りを日本橋方面へ北上する地点です。左手に銀座三越、右手に和光本館など高級店が並ぶ平坦な直線。終盤の疲労を熱い沿道の応援が後押しします。",
+        "latitude": 35.671315,
+        "longitude": 139.756687,
+        "elevation": 27.3,
+        "elevation_change": 11.0,
+        "aid": []
+      },
+      {
+        "distance_km": 35.0,
+        "description": "日本橋室町、日本橋三越本店を左手に、歴史ある街並みを駆け抜けます。ゴールまで残り7km、平坦な直線コースで、沿道の熱い応援が力になります。",
+        "latitude": 35.667199,
+        "longitude": 139.754437,
+        "elevation": 23.3,
+        "elevation_change": -4.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 35.5,
+        "description": "銀座中央通りを北上。左手に銀座三越、右手に和光の時計台が見える、華やかな銀座の中心地です。観客の熱い応援が、疲労困憊のランナーを力強く後押しします。",
+        "latitude": 35.663013,
+        "longitude": 139.752493,
+        "elevation": 23.0,
+        "elevation_change": -0.3,
+        "aid": []
+      },
+      {
+        "distance_km": 36.0,
+        "description": "銀座中央通りを北上。左手に新橋駅方面、右手に銀座の華やかな街並みが広がる平坦な区間です。沿道の熱い応援が終盤のランナーを後押しします。",
+        "latitude": 35.658646,
+        "longitude": 139.750606,
+        "elevation": 14.1,
+        "elevation_change": -8.9,
+        "aid": []
+      },
+      {
+        "distance_km": 36.5,
+        "description": "36.5km地点 - 標高14.5m",
+        "latitude": 35.654188,
+        "longitude": 139.749882,
+        "elevation": 14.5,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 37.0,
+        "description": "新橋交差点を過ぎ、日比谷通りを北上する緩やかな上り坂。左手にJRの高架、右手にオフィスビルが並び、ゴールまで残り5kmを切る正念場です。沿道の熱い応援が力になります。",
+        "latitude": 35.64973,
+        "longitude": 139.749158,
+        "elevation": 24.3,
+        "elevation_change": 9.8,
+        "aid": []
+      },
+      {
+        "distance_km": 37.5,
+        "description": "37.5km地点 - 標高18.0m",
+        "latitude": 35.646322,
+        "longitude": 139.746356,
+        "elevation": 18.0,
+        "elevation_change": -6.3,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 38.0,
+        "description": "芝公園交差点を左折し、増上寺の広大な敷地を左手に見ながら外苑東通りへ。緩やかな上り坂が始まり、東京タワーが視界に入り始める終盤の正念場です。",
+        "latitude": 35.648356,
+        "longitude": 139.748814,
+        "elevation": 27.0,
+        "elevation_change": 9.0,
+        "aid": []
+      },
+      {
+        "distance_km": 38.5,
+        "description": "銀座のメインストリート、中央通りを北上する区間です。左に銀座三越、右に和光本館がそびえ、華やかな街並みがランナーを鼓舞します。ゴールまで残り約3.7kmの平坦な直線で、疲労困憊のランナーを応援が後押しします。",
+        "latitude": 35.652855,
+        "longitude": 139.749575,
+        "elevation": 21.5,
+        "elevation_change": -5.5,
+        "aid": []
+      },
+      {
+        "distance_km": 39.0,
+        "description": "丸の内仲通りを行幸通りへ。左手にJPタワー（KITTE）、右手に東京国際フォーラムが見える直線。残り3km、東京駅を背にゴールへ向かう、精神的に踏ん張りどころです。",
+        "latitude": 35.65738,
+        "longitude": 139.750248,
+        "elevation": 12.2,
+        "elevation_change": -9.3,
+        "aid": []
+      },
+      {
+        "distance_km": 39.5,
+        "description": "東京駅丸の内駅舎が正面に迫り、行幸通りに入りゴールへの直線が始まる地点。右手に丸の内ビルディング、左手に新丸の内ビルディングがそびえ、沿道の応援が最高潮に達します。",
+        "latitude": 35.661667,
+        "longitude": 139.751735,
+        "elevation": 20.5,
+        "elevation_change": 8.3,
+        "aid": []
+      },
+      {
+        "distance_km": 40.0,
+        "description": "皇居外苑の広々とした直線路。左手に和田倉噴水公園、右手に皇居の緑が広がり、東京駅フィニッシュが目前に迫る高揚感あふれる地点です。",
+        "latitude": 35.665871,
+        "longitude": 139.753686,
+        "elevation": 21.0,
+        "elevation_change": 0.5,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 40.5,
+        "description": "日比谷通りを北上中。左手に皇居外苑の広大な緑、右手に高層ビル群が広がる。馬場先門交差点が近く、ゴールへの最後の右折を控える地点です。",
+        "latitude": 35.670132,
+        "longitude": 139.755728,
+        "elevation": 36.2,
+        "elevation_change": 15.2,
+        "aid": []
+      },
+      {
+        "distance_km": 41.0,
+        "description": "丸の内仲通りを抜け、行幸通りへ向かう最終盤。右手に東京駅丸の内駅舎、左手に丸の内ビル群が見え、ゴールへの期待が高まる平坦な直線コースです。",
+        "latitude": 35.673893,
+        "longitude": 139.758384,
+        "elevation": 20.5,
+        "elevation_change": -15.7,
+        "aid": []
+      },
+      {
+        "distance_km": 41.5,
+        "description": "ゴールまで残り約700m。行幸通りに入り、正面に東京駅丸の内駅舎が見える直線コースです。左手にJPタワー、右手に丸ビル・新丸ビルが並び、大歓声の中、最後の力を振り絞る地点です。",
+        "latitude": 35.676004,
+        "longitude": 139.761482,
+        "elevation": 31.6,
+        "elevation_change": 11.1,
+        "aid": []
+      },
+      {
+        "distance_km": 42.0,
+        "description": "東京駅丸の内駅舎を正面に望む行幸通り。ゴールまで残りわずか、沿道の熱い声援がランナーを後押しし、感動のフィニッシュが目前に迫る地点です。",
+        "latitude": 35.680842,
+        "longitude": 139.763075,
+        "elevation": 24.3,
+        "elevation_change": -7.3,
+        "aid": []
+      },
+      {
+        "distance_km": 42.195,
+        "description": "東京駅前の行幸通りがゴール地点。左手に歴史ある東京駅丸の内駅舎、右手に皇居方面を望む、広々とした直線コース。大歓声の中、感動のフィニッシュを迎えます。",
+        "latitude": 35.681936,
+        "longitude": 139.76329,
+        "elevation": 28.7,
+        "elevation_change": 4.4,
+        "aid": []
+      }
+    ]
+  },
+  "yokohama_marathon_2025": {
+    "race_name": "横浜マラソン2025",
+    "race_date": "2025-9-30",
+    "start_time": "08:30",
+    "description": "みなとみらい〜山下公園〜赤レンガ倉庫など横浜港周辺を中心に巡るコース。首都高の高架区間などで短いが急な高低差が出る箇所があり、海沿いの風や高速道路上の孤立した区間への対策が鍵となる。",
+    "gpx_url": "https://storage.googleapis.com/future-run-bucket-cloudstorage/conf/gpx/yokohama_marathon_2025.gpx",
+    "total_distance": 42.195,
+    "interval_km": 0.5,
+    "course_points": [
+      {
+        "distance_km": 0.0,
+        "description": "パシフィコ横浜前、みなとみらい大通りがスタート地点。左手に臨港パークと横浜ベイブリッジ、右手にインターコンチネンタルホテルを望み、横浜駅方面へ直進します。",
+        "latitude": 35.45420689078809,
+        "longitude": 139.63067631112307,
+        "elevation": 7.316534119658172,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 0.5,
+        "description": "スタート直後、みなとみらい大通りの広々とした直線。左手に横浜ランドマークタワーやクイーンズスクエアがそびえ、都市景観を楽しみながらペースを掴む区間です。",
+        "latitude": 35.45778931642171,
+        "longitude": 139.62756585148165,
+        "elevation": 5.663809856399894,
+        "elevation_change": -1.7,
+        "aid": []
+      },
+      {
+        "distance_km": 1.0,
+        "description": "スタート直後の国際橋を渡り終える地点。左手に横浜ランドマークタワー、右手に横浜税関クイーンの塔が見え始め、みなとみらいの開放的な景色が広がります。",
+        "latitude": 35.461896725110456,
+        "longitude": 139.62660947420335,
+        "elevation": 6.438643760047853,
+        "elevation_change": 0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 1.5,
+        "description": "スタート直後、みなとみらい大通りを直進する平坦な区間です。左手にクイーンズスクエア横浜、右手に横浜ランドマークタワーがそびえ立ち、都市景観が広がる中、ランナーの集団が密集しています。",
+        "latitude": 35.466302597093254,
+        "longitude": 139.62785146889956,
+        "elevation": 5.370845038443804,
+        "elevation_change": -1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 2.0,
+        "description": "臨港パーク入口付近。左手に広大な臨港パーク、右手に横浜港の開放的な景色が広がる平坦な区間です。海風を感じながら快適に走れます。",
+        "latitude": 35.4700668158501,
+        "longitude": 139.6304511995305,
+        "elevation": 5.337845593690872,
+        "elevation_change": -0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 2.5,
+        "description": "みなとみらい大橋を渡り終え、左手にパシフィコ横浜の巨大な建物、右手に臨港パークの緑が広がる地点です。広々とした平坦な直線路で、開放感があります。",
+        "latitude": 35.46924379484733,
+        "longitude": 139.63439105721181,
+        "elevation": 5.212611663155258,
+        "elevation_change": -0.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 3.0,
+        "description": "みなとみらい大橋を渡り終え、左手にランドマークタワー、右手に海を望む開放的な直線路。都市景観と海風を感じながら進みます。",
+        "latitude": 35.46565103799231,
+        "longitude": 139.63545520612413,
+        "elevation": 3.668404497206211,
+        "elevation_change": -1.5,
+        "aid": []
+      },
+      {
+        "distance_km": 3.5,
+        "description": "左手に歴史ある赤レンガ倉庫、右手に新港中央広場が広がる平坦な区間です。観光客で賑わうエリアを駆け抜け、横浜らしい景色を楽しめます。",
+        "latitude": 35.46190400520948,
+        "longitude": 139.63324324748856,
+        "elevation": 4.805281617678702,
+        "elevation_change": 1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 4.0,
+        "description": "新港中央広場を左手に、右手には歴史ある赤レンガ倉庫が見え始める地点。観光客で賑わうエリアを駆け抜ける、ほぼ平坦な直線コースです。",
+        "latitude": 35.457840956674254,
+        "longitude": 139.63565382867526,
+        "elevation": 5.287459163926542,
+        "elevation_change": 0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 4.5,
+        "description": "山下公園通りを直進。左手に氷川丸が停泊する山下公園、右手にホテルニューグランドなどの歴史的建造物が並び、横浜らしい景観が楽しめるフラットな区間です。",
+        "latitude": 35.45471347953119,
+        "longitude": 139.63928242957914,
+        "elevation": 3.556816954165697,
+        "elevation_change": -1.7,
+        "aid": []
+      },
+      {
+        "distance_km": 5.0,
+        "description": "左手に赤レンガ倉庫、右手に横浜港の開放的な景色が広がる平坦な区間です。歴史的建造物と海が織りなす美しい風景の中を走ります。応援も多いでしょう。",
+        "latitude": 35.45107792526471,
+        "longitude": 139.64223943031573,
+        "elevation": 4.849580273032188,
+        "elevation_change": 1.3,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 5.5,
+        "description": "新山下交差点付近。首都高速湾岸線の下を通過し、左手に横浜ベイブリッジを望む絶景ポイントです。右側は工場・倉庫地帯が広がる、比較的平坦な区間です。",
+        "latitude": 35.44775572580688,
+        "longitude": 139.64486776734233,
+        "elevation": 5.390683243982494,
+        "elevation_change": 0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 6.0,
+        "description": "横浜スタジアムの南側、横浜公園通りを東へ進む平坦な区間です。左手に横浜スタジアム、右手に横浜公園が広がり、多くのランナーがまだ集団で走る序盤の景色を楽しめます。",
+        "latitude": 35.44534866780434,
+        "longitude": 139.64932503123018,
+        "elevation": 5.370585381053388,
+        "elevation_change": -0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 6.5,
+        "description": "万国橋を渡り終え、新港中央通りを直進する平坦な区間です。左手に新港中央広場、右手に横浜ワールドポーターズが見え、開放感のある景色が広がります。",
+        "latitude": 35.44363200675126,
+        "longitude": 139.65362508131417,
+        "elevation": 6.463421728461981,
+        "elevation_change": 1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 7.0,
+        "description": "7.0km地点は、首都高速湾岸線の下を走る直線区間です。左手に新山下運河、右手に商業施設が見え、新山下トンネルが近づく平坦な道です。",
+        "latitude": 35.44230967228482,
+        "longitude": 139.65866419075542,
+        "elevation": 5.903225329704583,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 7.5,
+        "description": "横浜スタジアムの南側、横浜公園の緑を左手に、雄大なスタジアムを右手に望む平坦な区間です。歴史的建造物と近代的なビルが混在する景観の中を駆け抜けます。",
+        "latitude": 35.43919498818657,
+        "longitude": 139.6622875218707,
+        "elevation": 7.047240661457181,
+        "elevation_change": 1.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 8.0,
+        "description": "本牧ふ頭入口交差点手前。左手に工業地帯、右手に本牧ふ頭方面への分岐を見ながら、首都高速湾岸線の高架が迫る直線区間。視界が開け、風を感じやすいでしょう。",
+        "latitude": 35.43608200082414,
+        "longitude": 139.6663856801987,
+        "elevation": 4.553751251660287,
+        "elevation_change": -2.5,
+        "aid": []
+      },
+      {
+        "distance_km": 8.5,
+        "description": "本牧ふ頭入口交差点付近。左手に広がる本牧ふ頭の景色、右手に工場群を見ながら走る平坦な直線区間です。首都高速湾岸線へのアプローチ地点となります。",
+        "latitude": 35.432627614994395,
+        "longitude": 139.66920101318757,
+        "elevation": 4.976933378726244,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 9.0,
+        "description": "首都高速湾岸線の下を走る直線区間です。右手に本牧ふ頭の倉庫群が広がり、ベイブリッジへの上り坂が始まる直前で、比較的平坦な走りやすい道です。",
+        "latitude": 35.428595142516684,
+        "longitude": 139.66778736640484,
+        "elevation": 5.245111470110714,
+        "elevation_change": 0.3,
+        "aid": []
+      },
+      {
+        "distance_km": 9.5,
+        "description": "9.5km地点は、首都高湾岸線の下をくぐり、本牧ふ頭へ向かう産業道路の直線区間です。左手に横浜港の広大な景色、右手に工場群が広がり、視界が開けます。平坦で走りやすい区間です。",
+        "latitude": 35.42491695831299,
+        "longitude": 139.67079429501916,
+        "elevation": 9.58705587591976,
+        "elevation_change": 4.3,
+        "aid": []
+      },
+      {
+        "distance_km": 10.0,
+        "description": "山下公園通りを西進。左手に歴史あるホテルニューグランド、右手に山下公園の緑が広がる景観。首都高速の高架下をくぐり、緩やかなカーブを抜ける地点です。",
+        "latitude": 35.42046292322197,
+        "longitude": 139.670625163856,
+        "elevation": 9.822279948741198,
+        "elevation_change": 0.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 10.5,
+        "description": "本牧ふ頭入口を過ぎ、左手に広がるコンテナターミナルと大型船が見え始める地点。右手に首都高湾岸線が並走し、平坦な直線コースが続きます。風の影響を受けやすいエリアです。",
+        "latitude": 35.41628291035272,
+        "longitude": 139.66929698969435,
+        "elevation": 9.377804297953844,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 11.0,
+        "description": "本牧ふ頭入口交差点手前。左手に本牧ふ頭の海、右手に倉庫群が広がる、首都高速湾岸線の高架下を走る直線区間です。",
+        "latitude": 35.41345390510247,
+        "longitude": 139.66536268119233,
+        "elevation": 10.786637667566538,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 11.5,
+        "description": "本牧ふ頭線、本牧ふ頭入口交差点付近の平坦な直線区間です。左手に広大なコンテナヤード、右手に倉庫や工場が並ぶ工業地帯を走ります。",
+        "latitude": 35.412648346198,
+        "longitude": 139.66013951579336,
+        "elevation": 8.813412914052606,
+        "elevation_change": -2.0,
+        "aid": []
+      },
+      {
+        "distance_km": 12.0,
+        "description": "本牧通りを東進。首都高速湾岸線の高架下を走り、左手に本牧ふ頭の広大な景色、右手に住宅地が広がる平坦な直線区間です。視界が開け、ペースを上げやすいでしょう。",
+        "latitude": 35.41511536369371,
+        "longitude": 139.65595535885896,
+        "elevation": 8.59076430182904,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 12.5,
+        "description": "首都高速湾岸線上を海沿いに進む区間です。左手に横浜港の広大な景色、右手に本牧ふ頭のコンテナヤードが広がり、視界が開けています。平坦で走りやすい高速道路区間です。",
+        "latitude": 35.417807176036334,
+        "longitude": 139.6515562821488,
+        "elevation": 11.362928583286703,
+        "elevation_change": 2.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 13.0,
+        "description": "山下公園通りを西へ。左手に広大な山下公園、右手に歴史あるホテルニューグランドが見える、平坦で開放的な区間です。観光客も多いエリア。",
+        "latitude": 35.41865465941682,
+        "longitude": 139.64640982277655,
+        "elevation": 7.4646080657839775,
+        "elevation_change": -3.9,
+        "aid": []
+      },
+      {
+        "distance_km": 13.5,
+        "description": "本牧ふ頭入口交差点手前。首都高速の高架下を走り、右手に物流施設が広がる港湾エリアです。比較的直線的なコースで、応援はまばらになります。",
+        "latitude": 35.41810252985807,
+        "longitude": 139.64088099879004,
+        "elevation": 5.708109403029084,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 14.0,
+        "description": "本牧ふ頭D突堤付近。首都高速湾岸線の高架下を走る直線区間です。左手に広がるコンテナヤード、右手に高架が続く風景が特徴。視界が開け、風の影響を受けやすい平坦な道です。",
+        "latitude": 35.4170928802244,
+        "longitude": 139.63552232268557,
+        "elevation": 5.088492373935878,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 14.5,
+        "description": "山下公園通りを西進。左手に歴史あるホテルニューグランドや横浜人形の家が見え、右は山下公園の終盤です。この後、日本大通りへ右折する準備区間となります。",
+        "latitude": 35.41580352454748,
+        "longitude": 139.63038342144696,
+        "elevation": 4.391487997956574,
+        "elevation_change": -0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 15.0,
+        "description": "首都高速湾岸線上を走行。左手に広がる東京湾の絶景がランナーを励まします。ほぼ平坦な直線コースで、ペースを維持しやすい区間です。",
+        "latitude": 35.41328091212217,
+        "longitude": 139.62792324548602,
+        "elevation": 4.027382279746234,
+        "elevation_change": -0.4,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 15.5,
+        "description": "首都高速湾岸線の高架上を走る平坦な直線区間です。左手に本牧ふ頭のコンテナヤード、右手に東京湾の広大な景色が広がり、開放感があります。",
+        "latitude": 35.40939588924052,
+        "longitude": 139.6259717826655,
+        "elevation": 6.517119813710451,
+        "elevation_change": 2.5,
+        "aid": []
+      },
+      {
+        "distance_km": 16.0,
+        "description": "首都高速湾岸線上。左手に広がる横浜港の開放的な景色、右手に本牧ふ頭の工業地帯を望みます。海風を感じながら走る、比較的平坦な区間です。",
+        "latitude": 35.40562932158442,
+        "longitude": 139.62325390296144,
+        "elevation": 7.621647887863219,
+        "elevation_change": 1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 16.5,
+        "description": "首都高速湾岸線の高架下を走る直線区間。左手に広がる広大なコンテナヤードが特徴で、港湾の風景が広がります。日差しが遮られる区間です。",
+        "latitude": 35.40168210384399,
+        "longitude": 139.62040187995814,
+        "elevation": 9.461356149055064,
+        "elevation_change": 1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 17.0,
+        "description": "本牧ふ頭D突堤の折り返し地点。首都高速湾岸線の高架下を走り、左手に広がる海を望む直線区間です。折り返しで気分転換し、後半へ向かいましょう。",
+        "latitude": 35.39781617342894,
+        "longitude": 139.61778762566755,
+        "elevation": 7.994158367626369,
+        "elevation_change": -1.5,
+        "aid": []
+      },
+      {
+        "distance_km": 17.5,
+        "description": "首都高速湾岸線に入り、高架上を走る区間です。左手に広がる横浜港の雄大な景色、右手にコンテナヤードが特徴。風の影響を受けやすい直線コースです。",
+        "latitude": 35.39359476759083,
+        "longitude": 139.61643901722329,
+        "elevation": 11.117050844244659,
+        "elevation_change": 3.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 18.0,
+        "description": "首都高速湾岸線の下を走る区間です。日差しを避けつつ、左手に工場や倉庫が並ぶ風景の中を直進します。比較的平坦で走りやすい地点です。",
+        "latitude": 35.38945321637658,
+        "longitude": 139.61813211716714,
+        "elevation": 7.921883734874427,
+        "elevation_change": -3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 18.5,
+        "description": "首都高速湾岸線に入り、緩やかな上り坂が続く区間。左手に本牧ふ頭の工業地帯、右手に横浜港の景色が広がり、視界が開ける開放的な場所です。",
+        "latitude": 35.38600588802086,
+        "longitude": 139.6214330665263,
+        "elevation": 8.48629938904196,
+        "elevation_change": 0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 19.0,
+        "description": "国道357号線（産業道路）を南下する平坦な直線コース。左手に横浜ベイサイドマリーナ、右手に工場地帯が広がり、視界が開けます。",
+        "latitude": 35.383102556862504,
+        "longitude": 139.62580486424937,
+        "elevation": 7.096206530928612,
+        "elevation_change": -1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 19.5,
+        "description": "本牧ふ頭D突堤付近。首都高湾岸線の高架下を走り、左手に巨大なコンテナ群とガントリークレーンが並ぶ工業地帯の風景が広がります。直線で走りやすい区間です。",
+        "latitude": 35.38138687220635,
+        "longitude": 139.63054524888406,
+        "elevation": 6.460037679411471,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 20.0,
+        "description": "首都高速湾岸線上、本牧ふ頭沖合。左手に広がる横浜港の広大な海とコンテナターミナル、右手に本牧ふ頭の風景が広がる。平坦な直線コースで、視界が開け走りやすい区間です。",
+        "latitude": 35.3808306916709,
+        "longitude": 139.63079284682237,
+        "elevation": 8.707890064455569,
+        "elevation_change": 2.2,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 20.5,
+        "description": "首都高速湾岸線上の本牧ふ頭付近。左手に広がるコンテナヤードが特徴的な直線区間です。海風の影響を受けやすい場所なので注意しましょう。",
+        "latitude": 35.3825399983083,
+        "longitude": 139.6258591117225,
+        "elevation": 8.051062014885247,
+        "elevation_change": -0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 21.0,
+        "description": "首都高速湾岸線の海上区間。左手に横浜ベイブリッジが迫り、右手に広がる海と遠くの工場地帯が特徴。ほぼ平坦な直線コースで、潮風を感じながら走れます。",
+        "latitude": 35.38527561977032,
+        "longitude": 139.62175863430056,
+        "elevation": 11.06937315966934,
+        "elevation_change": 3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 21.5,
+        "description": "首都高速湾岸線の高架上。左手に広がる横浜港の広大な海、右手に本牧ふ頭のコンテナヤードを望む、ほぼ平坦な直線区間です。",
+        "latitude": 35.3883847960829,
+        "longitude": 139.6184957938583,
+        "elevation": 11.526441162452102,
+        "elevation_change": 0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 22.0,
+        "description": "22.0km地点は、本牧ふ頭D突堤の折り返し手前。首都高速湾岸線の高架下を走り、左手にコンテナヤード、右手に倉庫群が広がる工業地帯。平坦で直線的な区間です。",
+        "latitude": 35.38499843200081,
+        "longitude": 139.62205226338375,
+        "elevation": 9.771605632267892,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 22.5,
+        "description": "横浜南部市場の南側、国道357号線を首都高速湾岸線の高架下で走行。左手に市場、右手に工場地帯が広がる平坦な直線コース。折り返し地点が近く、後半戦への切り替えポイントです。",
+        "latitude": 35.38228019130255,
+        "longitude": 139.6265728875382,
+        "elevation": 8.52867775876075,
+        "elevation_change": -1.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 23.0,
+        "description": "本牧通りを西進。本牧ふ頭入口交差点を過ぎ、左手に本牧市民公園や本牧山頂公園の入口が見え始める緩やかなアップダウン区間です。",
+        "latitude": 35.380711717812304,
+        "longitude": 139.63167299228277,
+        "elevation": 9.276898157782853,
+        "elevation_change": 0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 23.5,
+        "description": "首都高速湾岸線の高架下を走る、広々とした産業道路の直線区間です。周囲は工場や倉庫が立ち並ぶ工業地帯で、視界が開けています。比較的平坦で走りやすい区間です。",
+        "latitude": 35.379637644004305,
+        "longitude": 139.63709442957776,
+        "elevation": 12.339069181121886,
+        "elevation_change": 3.1,
+        "aid": []
+      },
+      {
+        "distance_km": 24.0,
+        "description": "首都高速湾岸線の下を走り、左手に広がる工場群と港湾施設を眺めながら進む直線区間です。海風を感じる平坦な道で、折り返し地点が近づきます。",
+        "latitude": 35.37921291851633,
+        "longitude": 139.638737535569,
+        "elevation": 11.721585393883288,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 24.5,
+        "description": "24.5km地点は首都高速湾岸線の海上区間です。左手に本牧ふ頭のコンテナヤード、右手に横浜港の広大な海が広がり、視界が開けます。風の影響を受けやすい地点です。",
+        "latitude": 35.380455274613226,
+        "longitude": 139.63328948354848,
+        "elevation": 9.628147257491946,
+        "elevation_change": -2.1,
+        "aid": []
+      },
+      {
+        "distance_km": 25.0,
+        "description": "首都高速湾岸線上、本牧ふ頭D突堤付近。左手に広がる東京湾の開放的な眺め、右手にコンテナ群が広がる直線区間です。遠くに横浜ベイブリッジも望めます。海風に注意しましょう。",
+        "latitude": 35.38182271366345,
+        "longitude": 139.6281600585641,
+        "elevation": 9.733139400370419,
+        "elevation_change": 0.1,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 25.5,
+        "description": "25.5km地点は、首都高速湾岸線上、本牧ふ頭D突堤を折り返し大黒ふ頭へ向かう平坦な直線区間です。左手に広がる横浜港とコンテナターミナル、右手に工業地帯の風景が特徴。風の影響を受けやすい場所です。",
+        "latitude": 35.38422647524075,
+        "longitude": 139.62339539125514,
+        "elevation": 10.93362935539335,
+        "elevation_change": 1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 26.0,
+        "description": "例年のコースでは、首都高速湾岸線上。左手に本牧ふ頭のコンテナヤード、右手に広大な東京湾が広がる開放的な区間です。風の影響を受けやすいでしょう。",
+        "latitude": 35.387371082049604,
+        "longitude": 139.6195760808317,
+        "elevation": 13.296397369354963,
+        "elevation_change": 2.4,
+        "aid": []
+      },
+      {
+        "distance_km": 26.5,
+        "description": "幸浦入口交差点付近。首都高湾岸線の高架下を走る平坦な直線区間です。左手に幸浦の工場群、右手に横浜港の海が広がり、視界が開けます。",
+        "latitude": 35.39118022108717,
+        "longitude": 139.61684774189126,
+        "elevation": 12.16732382401824,
+        "elevation_change": -1.1,
+        "aid": []
+      },
+      {
+        "distance_km": 27.0,
+        "description": "首都高速湾岸線上の直線区間です。左手に広がる横浜港の雄大な景色と工業地帯を望みながら、単調になりがちな高速道路を走り抜けます。視界が開け、風を感じやすい区間です。",
+        "latitude": 35.395559750432106,
+        "longitude": 139.61643782527204,
+        "elevation": 10.471586513333023,
+        "elevation_change": -1.7,
+        "aid": []
+      },
+      {
+        "distance_km": 27.5,
+        "description": "横浜港シンボルタワーが左手に見え、本牧ふ頭の先端で海風を感じる開放的な区間です。折り返し地点が近く、対向車線では折り返してきたランナーとすれ違います。",
+        "latitude": 35.39959768267607,
+        "longitude": 139.61874438798208,
+        "elevation": 8.227376019582152,
+        "elevation_change": -2.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 28.0,
+        "description": "首都高速湾岸線の下を東へ進む直線区間。本牧ふ頭入口交差点手前で、左手に倉庫群が広がる。単調な風景だが、次の交差点でコースが左折し、風景が変わる。",
+        "latitude": 35.40361315882723,
+        "longitude": 139.62154947628315,
+        "elevation": 9.640656000003219,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 28.5,
+        "description": "首都高速湾岸線の高架下を走る本牧ふ頭の直線区間です。左手に倉庫群が広がり、単調ながらも平坦でペースを維持しやすい地点です。",
+        "latitude": 35.40749978203349,
+        "longitude": 139.62423010010576,
+        "elevation": 11.392610765062273,
+        "elevation_change": 1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 29.0,
+        "description": "本牧ふ頭入口交差点付近。首都高速湾岸線の下をくぐり、左手に広がる本牧ふ頭の倉庫群を見ながら進みます。高速道路からの下り坂が終わり、平坦な道でペースを立て直す区間です。",
+        "latitude": 35.41122304934457,
+        "longitude": 139.6274069510823,
+        "elevation": 8.716630283743143,
+        "elevation_change": -2.7,
+        "aid": []
+      },
+      {
+        "distance_km": 29.5,
+        "description": "29.5km地点は、首都高速湾岸線上、本牧ふ頭の広大なコンテナヤードを左手に、右手に横浜港の海が広がる区間です。ほぼ平坦な直線で、視界が開け、風を感じやすいでしょう。",
+        "latitude": 35.41395803171881,
+        "longitude": 139.63168712053337,
+        "elevation": 11.571643532253802,
+        "elevation_change": 2.9,
+        "aid": []
+      },
+      {
+        "distance_km": 30.0,
+        "description": "首都高速湾岸線上の本牧ふ頭D突堤付近。左手に広大な東京湾、右手にコンテナヤードが広がる高架区間です。視界が開け、風を感じやすいでしょう。",
+        "latitude": 35.41568974289307,
+        "longitude": 139.63661940507205,
+        "elevation": 11.899540294893086,
+        "elevation_change": 0.3,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 30.5,
+        "description": "左手に広大な山下公園、右手に歴史あるホテルニューグランドが広がる平坦な直線区間です。多くの応援がランナーを力強く後押しします。",
+        "latitude": 35.41705056828279,
+        "longitude": 139.64186652353868,
+        "elevation": 12.058508518151939,
+        "elevation_change": 0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 31.0,
+        "description": "横浜スタジアムの南側を通過する平坦な区間です。左手にスタジアム、右手に横浜公園が広がり、多くの応援がランナーを後押しします。",
+        "latitude": 35.418539281731185,
+        "longitude": 139.64707360700945,
+        "elevation": 10.403106689453125,
+        "elevation_change": -1.7,
+        "aid": []
+      },
+      {
+        "distance_km": 31.5,
+        "description": "首都高速湾岸線上の高架区間です。左手に横浜港の広大な海とコンテナヤード、右手に本牧ふ頭の工業地帯が広がる直線コース。視界は良好ですが、風の影響を受けやすい地点です。",
+        "latitude": 35.417674026053916,
+        "longitude": 139.65237404838552,
+        "elevation": 9.856872943229973,
+        "elevation_change": -0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 32.0,
+        "description": "首都高速湾岸線の高架下を走る本牧ふ頭の工業地帯です。左手に倉庫群が広がり、単調な直線が続く平坦な区間。終盤に向けて精神力が試されるポイントです。",
+        "latitude": 35.41480030940084,
+        "longitude": 139.65669100187102,
+        "elevation": 10.324074649251997,
+        "elevation_change": 0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 32.5,
+        "description": "首都高速湾岸線上。左右に東京湾の広大な景色が広がり、遠くに横浜市街地を望む。平坦で直線的なコースが続くため、ペースを維持しやすいでしょう。",
+        "latitude": 35.41260833319261,
+        "longitude": 139.661283128257,
+        "elevation": 9.369995553977787,
+        "elevation_change": -1.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 33.0,
+        "description": "首都高速湾岸線の高架下を走る平坦な区間です。左手に倉庫群が広がり、単調な景色が続くため、精神力が試されます。風の影響も受けやすいエリアです。",
+        "latitude": 35.41412148432891,
+        "longitude": 139.66640123384778,
+        "elevation": 9.399319825693965,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 33.5,
+        "description": "本牧ふ頭入口交差点付近。首都高速湾岸線の高架下を走り、左手に高架、右手に工場・倉庫が広がる直線区間です。疲労がピークに達する単調な地点となります。",
+        "latitude": 35.417253948691744,
+        "longitude": 139.67003886300625,
+        "elevation": 8.505197879858315,
+        "elevation_change": -0.9,
+        "aid": []
+      },
+      {
+        "distance_km": 34.0,
+        "description": "首都高速湾岸線上の高架区間です。右手に広がる横浜港の景色が特徴で、開放感があります。風の影響を受けやすく、単調な直線が続くため、精神力が試される地点です。",
+        "latitude": 35.42176556041081,
+        "longitude": 139.6707810903767,
+        "elevation": 10.62683881726116,
+        "elevation_change": 2.1,
+        "aid": []
+      },
+      {
+        "distance_km": 34.5,
+        "description": "本牧ふ頭入口交差点付近。首都高速の高架下を走り、左手に倉庫群、右手に高架が続く直線区間です。終盤の我慢どころで、単調な風景が続きます。",
+        "latitude": 35.426204564112396,
+        "longitude": 139.67098223874083,
+        "elevation": 10.097770337946713,
+        "elevation_change": -0.5,
+        "aid": []
+      },
+      {
+        "distance_km": 35.0,
+        "description": "本牧ふ頭の工業地帯を走る平坦な直線路です。左手に広がるコンテナヤード、右手に首都高速湾岸線の高架が見えます。終盤の疲労が蓄積する中、海風を感じながら進む区間です。",
+        "latitude": 35.43050681871007,
+        "longitude": 139.67101407458426,
+        "elevation": 7.995595977641642,
+        "elevation_change": -2.1,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 35.5,
+        "description": "本牧ふ頭から市街地へ戻る平坦な直線区間です。左手に広がるコンテナヤードと倉庫群が特徴。終盤の疲労が蓄積する地点で、風の影響を受けやすいでしょう。",
+        "latitude": 35.43495119267511,
+        "longitude": 139.66970052355722,
+        "elevation": 9.330722917802632,
+        "elevation_change": 1.3,
+        "aid": []
+      },
+      {
+        "distance_km": 36.0,
+        "description": "山下公園通りを直進する平坦な区間です。左手に山下公園、右手にホテルニューグランドが見え、ゴールまで残り約6km。多くの応援がランナーを後押しします。",
+        "latitude": 35.43827017725347,
+        "longitude": 139.66790226672848,
+        "elevation": 4.880128346383572,
+        "elevation_change": -4.5,
+        "aid": []
+      },
+      {
+        "distance_km": 36.5,
+        "description": "横浜スタジアムの南側を通過。左手にスタジアム、右手に横浜公園が広がる平坦な直線路です。ゴールまで残り約5.7km、ラストスパートへの準備を。",
+        "latitude": 35.43398013076184,
+        "longitude": 139.6698405603248,
+        "elevation": 7.918432807549834,
+        "elevation_change": 3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 37.0,
+        "description": "山下公園通りを直進。左手に山下公園、右手に横浜中華街の朝陽門が見え、応援も多い賑やかな区間です。ゴールまで残り5kmを切り、ラストスパートへの準備を。",
+        "latitude": 35.432195440907975,
+        "longitude": 139.67212364122955,
+        "elevation": 4.169071192853153,
+        "elevation_change": -3.7,
+        "aid": []
+      },
+      {
+        "distance_km": 37.5,
+        "description": "山下公園を過ぎ、日本大通りを横浜スタジアムへ向かう直線路です。沿道には応援が増え、ゴールが近づく高揚感を感じるフラットな区間です。",
+        "latitude": 35.43472685546946,
+        "longitude": 139.66802787269987,
+        "elevation": 4.04676269274205,
+        "elevation_change": -0.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 38.0,
+        "description": "横浜スタジアムの横を通過。左手に横浜公園、右手に横浜市役所が見える市街地コースです。ゴールまで残りわずか、沿道の応援が力になります。",
+        "latitude": 35.43785350696912,
+        "longitude": 139.6642715831755,
+        "elevation": 5.038219871930778,
+        "elevation_change": 1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 38.5,
+        "description": "首都高速湾岸線の高架下、本牧ふ頭エリアを走る直線コースです。左手に東京湾、右手にコンテナヤードが広がり、終盤の単調な風景で精神力が試される地点です。",
+        "latitude": 35.44089025722727,
+        "longitude": 139.66040499147235,
+        "elevation": 4.0846394980326295,
+        "elevation_change": -1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 39.0,
+        "description": "山下公園通りを西進する終盤。左手に広大な山下公園、右手に横浜中華街の門が見えます。ゴールまで残りわずか、沿道の熱い応援がランナーの背中を押す区間です。",
+        "latitude": 35.443756162367805,
+        "longitude": 139.65608464520275,
+        "elevation": 5.9387704730033875,
+        "elevation_change": 1.9,
+        "aid": []
+      },
+      {
+        "distance_km": 39.5,
+        "description": "横浜スタジアムを右手に、横浜公園の緑を左手に見ながら進む、ゴールまで残り約2.7kmの直線区間です。最後の力を振り絞るランナーを応援する声が響きます。",
+        "latitude": 35.44428929477955,
+        "longitude": 139.65130363164354,
+        "elevation": 5.588436068035662,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 40.0,
+        "description": "首都高速湾岸線の高架下を走る直線区間。フィニッシュまで残り約2km、左手に本牧ふ頭方面の海を望みつつ、最後の力を振り絞る地点です。",
+        "latitude": 35.446845421508925,
+        "longitude": 139.6470172265903,
+        "elevation": 5.45827787835151,
+        "elevation_change": -0.1,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 40.5,
+        "description": "横浜スタジアムを左手に見ながら進む、フィニッシュまで残り約1.7kmの平坦な直線です。多くの応援がランナーを後押しする、ラストスパートへの重要な地点です。",
+        "latitude": 35.44904002804132,
+        "longitude": 139.642865788921,
+        "elevation": 4.527709315530956,
+        "elevation_change": -0.9,
+        "aid": []
+      },
+      {
+        "distance_km": 41.0,
+        "description": "新港中央広場を通過。左手に赤レンガ倉庫、右手に横浜税関（クイーンの塔）が見える、ゴールまで残りわずかの平坦な直線路です。歴史的建造物に囲まれ、フィニッシュへの期待が高まる区間です。",
+        "latitude": 35.45257924652782,
+        "longitude": 139.6439830650775,
+        "elevation": 2.7936874963343143,
+        "elevation_change": -1.7,
+        "aid": []
+      },
+      {
+        "distance_km": 41.5,
+        "description": "横浜税関（クイーンの塔）を左手に見ながら、フィニッシュへ向かう最後の直線区間。右手に横浜港大さん橋国際客船ターミナルが広がり、港の景色がランナーを励まします。",
+        "latitude": 35.45575070319956,
+        "longitude": 139.64215449647932,
+        "elevation": 3.461746455170214,
+        "elevation_change": 0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 42.0,
+        "description": "臨港パークの広大な芝生が左手に広がり、右手にパシフィコ横浜の建物が見える地点です。ゴールまで残りわずか、最後の力を振り絞るフラットな直線路です。",
+        "latitude": 35.45623394861364,
+        "longitude": 139.63932367130312,
+        "elevation": 4.174105198122561,
+        "elevation_change": 0.7,
+        "aid": []
+      },
+      {
+        "distance_km": 42.5,
+        "description": "パシフィコ横浜を左手に見ながら、ゴールゲートが目前に迫る最後の直線区間です。沿道の熱い声援がランナーを後押しし、達成感がこみ上げる感動的なフィニッシュロードです。",
+        "latitude": 35.45999979727677,
+        "longitude": 139.6379151351705,
+        "elevation": 2.024846425279975,
+        "elevation_change": -2.1,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 42.195,
+        "description": "フィニッシュライン直前！左手にパシフィコ横浜、右手に臨港パークが広がり、大歓声の中、ゴールゲートが目の前に。感動の瞬間が訪れる地点です。",
+        "latitude": 35.45752612450356,
+        "longitude": 139.638005481483,
+        "elevation": 1.1835768055170774,
+        "elevation_change": -0.8,
+        "aid": []
+      }
+    ]
+  },
+  "kanazawa_marathon_2025": {
+    "race_name": "金沢マラソン2025",
+    "race_date": "2025-10-07",
+    "start_time": "08:30",
+    "description": "兼六園・金沢城など歴史的景観ゾーンや中心市街地、山側幹線、学生街など7つのゾーンを巡る“回遊型”コース。観光名所が集まるため変化に富み、河岸段丘を貫く高架橋などで高低差も感じられる設計。",
+    "gpx_url": "https://storage.googleapis.com/future-run-bucket-cloudstorage/conf/gpx/kanazawa_marathon_2025.gpx",
+    "total_distance": 42.195,
+    "interval_km": 0.5,
+    "course_points": [
+      {
+        "distance_km": 0.0,
+        "description": "金沢市役所前、広坂通りがスタート地点です。左手にしいのき迎賓館、右手に金沢市役所を見ながら、兼六園方面へ緩やかな上り坂を走り出します。道幅は広く、多くのランナーが一斉にスタートする活気ある場所です。",
+        "latitude": 36.561810756102204,
+        "longitude": 136.6588789690286,
+        "elevation": 22.0,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 0.5,
+        "description": "スタート直後、広坂交差点を右折し百万石通りを北上。左手に金沢21世紀美術館、右手に香林坊アトリオが見え始める緩やかな下り坂です。",
+        "latitude": 36.56521674245596,
+        "longitude": 136.66215537115932,
+        "elevation": 23.399999618530273,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 1.0,
+        "description": "スタートから駅前通りを南下。左手に金沢エムザが見え、まもなく武蔵ヶ辻交差点。近江町市場が近く、まだ平坦な直線コースです。",
+        "latitude": 36.56857218593359,
+        "longitude": 136.66422058828175,
+        "elevation": 14.0,
+        "elevation_change": -9.4,
+        "aid": []
+      },
+      {
+        "distance_km": 1.5,
+        "description": "武蔵ヶ辻交差点付近。左手に活気ある近江町市場が見え、大通りを直進する平坦な区間です。序盤の賑やかな雰囲気を感じながら進みます。",
+        "latitude": 36.57126445323229,
+        "longitude": 136.66128700599074,
+        "elevation": 14.399999618530273,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 2.0,
+        "description": "金沢駅東口交差点を過ぎた直後の直線区間。左手にホテル日航金沢、右手に駅前のビル群が広がる、広々とした駅前通りを南下します。",
+        "latitude": 36.57227556221187,
+        "longitude": 136.65579099208117,
+        "elevation": 11.199999809265137,
+        "elevation_change": -3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 2.5,
+        "description": "武蔵ヶ辻交差点を過ぎ、金沢の中心市街地を南下。左手にエムザを見ながら、香林坊へ向かう緩やかな上り坂が始まる地点です。",
+        "latitude": 36.57576151192188,
+        "longitude": 136.65238332934678,
+        "elevation": 6.199999809265137,
+        "elevation_change": -5.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 3.0,
+        "description": "兼六園下交差点を過ぎ、左手に金沢城公園石川門、右手に兼六園桂坂口を見ながら緩やかな下り坂を進みます。歴史的な景観が広がる区間です。",
+        "latitude": 36.576073821634054,
+        "longitude": 136.65184445679188,
+        "elevation": 5.800000190734863,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 3.5,
+        "description": "広坂通りを東進。左手に金沢21世紀美術館が見え、この先、兼六園下交差点へ向けて緩やかな上り坂が始まります。歴史と現代が融合した景観を楽しめます。",
+        "latitude": 36.572624752298,
+        "longitude": 136.6553885769099,
+        "elevation": 9.600000381469727,
+        "elevation_change": 3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 4.0,
+        "description": "武蔵ヶ辻を過ぎ、金沢駅方面へ向かう百万石通りを北上する直線区間です。左手に金沢エムザが見え、市街地の活気を感じながら走ります。比較的平坦で走りやすい区間です。",
+        "latitude": 36.568464897572994,
+        "longitude": 136.65430597029626,
+        "elevation": 14.199999809265137,
+        "elevation_change": 4.6,
+        "aid": []
+      },
+      {
+        "distance_km": 4.5,
+        "description": "金沢城公園の石川門を左手に見ながら、大手堀沿いを走る歴史的な景観区間です。右手には兼六園の緑が広がり、緩やかな下り坂が続きます。",
+        "latitude": 36.5641369856894,
+        "longitude": 136.65379534475505,
+        "elevation": 17.799999237060547,
+        "elevation_change": 3.6,
+        "aid": []
+      },
+      {
+        "distance_km": 5.0,
+        "description": "金沢駅西口を過ぎ、北陸本線の高架下をくぐった直後です。右手に駅西口の建物群が見える平坦な直線区間で、西念交差点の手前になります。",
+        "latitude": 36.5598457865417,
+        "longitude": 136.65249899961054,
+        "elevation": 15.399999618530273,
+        "elevation_change": -2.4,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 5.5,
+        "description": "金沢21世紀美術館の横を通過し、広坂交差点に差し掛かる地点です。緩やかな上り坂が続く区間で、文化的な景観が広がります。",
+        "latitude": 36.556725203990936,
+        "longitude": 136.6493623238057,
+        "elevation": 23.200000762939453,
+        "elevation_change": 7.8,
+        "aid": []
+      },
+      {
+        "distance_km": 6.0,
+        "description": "金沢駅前を過ぎ、彦三町交差点を通過。浅野川大橋へ向かう直線区間です。左手に浅野川、右手に商店街が広がる平坦な道で、東山方面への序盤です。",
+        "latitude": 36.5533285215497,
+        "longitude": 136.6520802397281,
+        "elevation": 35.400001525878906,
+        "elevation_change": 12.2,
+        "aid": []
+      },
+      {
+        "distance_km": 6.5,
+        "description": "武蔵ヶ辻交差点付近。左手に百貨店「金沢エムザ」が見える、広々とした市街地の大通りです。この先、金沢駅方面へ向かう比較的平坦で走りやすい区間です。",
+        "latitude": 36.54953755438328,
+        "longitude": 136.64966474287212,
+        "elevation": 34.79999923706055,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 7.0,
+        "description": "香林坊・片町の繁華街を抜け、犀川大橋へ向かう直線区間です。左手に片町きらら、右手に金沢東急ホテルが見え、沿道の応援も多い走りやすい区間です。",
+        "latitude": 36.54510009102523,
+        "longitude": 136.64896200411022,
+        "elevation": 37.599998474121094,
+        "elevation_change": 2.8,
+        "aid": []
+      },
+      {
+        "distance_km": 7.5,
+        "description": "金沢駅西口交差点を過ぎ、駅西大通りへ。平坦な直線が続き、ペースを上げやすい区間です。左手にオフィスビル、右手にホテルなどが見えます。",
+        "latitude": 36.540783578529954,
+        "longitude": 136.64844224229455,
+        "elevation": 35.20000076293945,
+        "elevation_change": -2.4,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 8.0,
+        "description": "本多の森公園へ向かう緩やかな下り坂。左手に石川県立歴史博物館、右手に石川県立美術館が見え、歴史と文化を感じるエリアです。",
+        "latitude": 36.5362343005836,
+        "longitude": 136.6477679181844,
+        "elevation": 31.799999237060547,
+        "elevation_change": -3.4,
+        "aid": []
+      },
+      {
+        "distance_km": 8.5,
+        "description": "広坂交差点を過ぎ、左手に金沢21世紀美術館、右手に兼六園の緑を望む市街地中心部。緩やかな下り坂で走りやすい区間です。",
+        "latitude": 36.531798010692,
+        "longitude": 136.64700508117676,
+        "elevation": 27.799999237060547,
+        "elevation_change": -4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 9.0,
+        "description": "広坂通りを北上する緩やかな上り坂。左手に金沢21世紀美術館、右手に金沢市役所が広がり、文化と行政の中心地を駆け抜けます。",
+        "latitude": 36.527531035244465,
+        "longitude": 136.64587712846696,
+        "elevation": 29.200000762939453,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 9.5,
+        "description": "広坂通りを西進する地点。左手に金沢市役所、右手にしいのき迎賓館が見え、兼六園周辺のアップダウンを終え、少し落ち着く区間です。",
+        "latitude": 36.528231259435415,
+        "longitude": 136.65097139775753,
+        "elevation": 41.79999923706055,
+        "elevation_change": 12.6,
+        "aid": []
+      },
+      {
+        "distance_km": 10.0,
+        "description": "金沢市最大の繁華街・片町交差点を過ぎ、犀川大橋へ向かう平坦な区間です。左手に片町きらら、右手に飲食店街が広がり、沿道の活気ある応援がランナーを後押しします。",
+        "latitude": 36.53223722241819,
+        "longitude": 136.6533916722983,
+        "elevation": 50.599998474121094,
+        "elevation_change": 8.8,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 10.5,
+        "description": "香林坊交差点直後、金沢の中心市街地です。左手に大和香林坊店、右手に香林坊アトリオなど商業施設が並び、多くの観客の声援が力になる平坦な区間です。",
+        "latitude": 36.53595853596926,
+        "longitude": 136.65631880052388,
+        "elevation": 50.0,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 11.0,
+        "description": "広坂交差点を過ぎ、左手に金沢21世紀美術館、右手に商業施設が並ぶ市街地中心部。緩やかな下り坂で、多くの応援が力になるでしょう。",
+        "latitude": 36.53523165732622,
+        "longitude": 136.66158800013363,
+        "elevation": 60.20000076293945,
+        "elevation_change": 10.2,
+        "aid": [
+          "金沢砂丘すいかゼリー",
+          "ポッキー（五郎島金時）"
+        ]
+      },
+      {
+        "distance_km": 11.5,
+        "description": "浅野川大橋を渡り終え、橋場町交差点へ。左手にひがし茶屋街への道が見え、右手に浅野川が流れる歴史的な街並みの中、緩やかな下り坂を進みます。",
+        "latitude": 36.5336456336081,
+        "longitude": 136.66684437543154,
+        "elevation": 63.400001525878906,
+        "elevation_change": 3.2,
+        "aid": []
+      },
+      {
+        "distance_km": 12.0,
+        "description": "金沢駅東口を過ぎ、金沢駅前通りを南下する区間です。左手にホテル日航金沢、右手に金沢駅を見ながら進む、比較的平坦な道です。",
+        "latitude": 36.532961167395115,
+        "longitude": 136.6726754978299,
+        "elevation": 50.0,
+        "elevation_change": -13.4,
+        "aid": []
+      },
+      {
+        "distance_km": 12.5,
+        "description": "12.5km地点 - 標高46.79999923706055m",
+        "latitude": 36.53329845517874,
+        "longitude": 136.67798400856555,
+        "elevation": 46.79999923706055,
+        "elevation_change": -3.2,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 13.0,
+        "description": "広坂交差点付近。左手に金沢21世紀美術館、右手にしいのき迎賓館が見える、緩やかな上り坂です。文化的な景観が広がる区間です。",
+        "latitude": 36.533644711598754,
+        "longitude": 136.68349200859666,
+        "elevation": 47.599998474121094,
+        "elevation_change": 0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 13.5,
+        "description": "香林坊交差点を過ぎ、片町へ向かう市街地中心部。左手に片町きらら、右手に香林坊東急スクエアが見える緩やかな下り坂。応援も力になる区間です。",
+        "latitude": 36.53652456589043,
+        "longitude": 136.6902541089803,
+        "elevation": 43.599998474121094,
+        "elevation_change": -4.0,
+        "aid": []
+      },
+      {
+        "distance_km": 14.0,
+        "description": "金沢駅東口に差し掛かる地点。左手に金沢のシンボル「鼓門」が大きく見え、多くの応援がランナーを鼓舞します。この区間は平坦です。",
+        "latitude": 36.538988426327705,
+        "longitude": 136.69197021983564,
+        "elevation": 42.599998474121094,
+        "elevation_change": -1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 14.5,
+        "description": "広坂通りを南下。左手に金沢21世紀美術館、右手にしいのき迎賓館が広がる、歴史と現代アートが融合した景観。緩やかな下り坂で走りやすい区間です。",
+        "latitude": 36.543222796171904,
+        "longitude": 136.6908165346831,
+        "elevation": 37.20000076293945,
+        "elevation_change": -5.4,
+        "aid": [
+          "カニビーバー",
+          "あおさ塩ビーバー",
+          "笹寿し紅鮭"
+        ]
+      },
+      {
+        "distance_km": 15.0,
+        "description": "ひがし茶屋街を過ぎ、浅野川沿いを北上する平坦な区間です。左手に浅野川、右手に風情ある街並みが広がり、開放感があります。",
+        "latitude": 36.54772714711726,
+        "longitude": 136.69010197743773,
+        "elevation": 32.79999923706055,
+        "elevation_change": -4.4,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 15.5,
+        "description": "片町スクランブル交差点付近。左手に金沢東急ホテル、右手に片町きららが見える市街地中心部です。応援が多く、やや緩やかな下り坂が続く区間です。",
+        "latitude": 36.551869148388505,
+        "longitude": 136.6884104255587,
+        "elevation": 32.400001525878906,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 16.0,
+        "description": "広坂交差点からの緩やかな下り坂で、左手に金沢21世紀美術館、右手にしいのき迎賓館が見えます。香林坊の繁華街が目前に迫る区間です。",
+        "latitude": 36.555654499679804,
+        "longitude": 136.68552830815315,
+        "elevation": 25.799999237060547,
+        "elevation_change": -6.6,
+        "aid": []
+      },
+      {
+        "distance_km": 16.5,
+        "description": "金沢駅東広場を過ぎ、駅前の大通りを南下する平坦な直線区間です。左手にホテル日航金沢、右手にANAクラウンプラザホテル金沢など高層ビルが並び、市街地中心部へ向かいます。沿道の応援も増え始める地点です。",
+        "latitude": 36.55523590743542,
+        "longitude": 136.6813302319497,
+        "elevation": 23.799999237060547,
+        "elevation_change": -2.0,
+        "aid": []
+      },
+      {
+        "distance_km": 17.0,
+        "description": "香林坊交差点手前。左手に大和香林坊店、右手に香林坊アトリオなど商業施設が並ぶ市街地中心部。緩やかな下り坂で走りやすい区間です。",
+        "latitude": 36.55915000475943,
+        "longitude": 136.67857082560658,
+        "elevation": 22.200000762939453,
+        "elevation_change": -1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 17.5,
+        "description": "広坂通りを南下。左手に金沢21世紀美術館、右手にしいのき迎賓館が見える、市街地中心部へ向かう緩やかな下り坂です。",
+        "latitude": 36.559360306710005,
+        "longitude": 136.6732460539788,
+        "elevation": 23.0,
+        "elevation_change": 0.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 18.0,
+        "description": "広坂通りを東進する平坦な直線区間です。左手に金沢21世紀美術館、右手にしいのき迎賓館が見え、歴史と現代アートが融合した市街地の景観が広がります。",
+        "latitude": 36.56188334338367,
+        "longitude": 136.66893809102476,
+        "elevation": 21.200000762939453,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 18.5,
+        "description": "左手に金沢21世紀美術館を望む、兼六園下交差点へ向かう緩やかな下り坂です。広々とした百万石通りで、金沢の主要観光エリアを駆け抜けます。",
+        "latitude": 36.56506519764662,
+        "longitude": 136.6657076217234,
+        "elevation": 22.399999618530273,
+        "elevation_change": 1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 19.0,
+        "description": "金沢大学角間キャンパスへ向かう緩やかな上り坂の序盤です。左手に大学の広大な敷地、右側は緑豊かな景色が広がります。ここから上り坂が続くため、ペース配分を意識しましょう。",
+        "latitude": 36.56752293929458,
+        "longitude": 136.66436458937824,
+        "elevation": 17.0,
+        "elevation_change": -5.4,
+        "aid": []
+      },
+      {
+        "distance_km": 19.5,
+        "description": "兼六園下交差点を左折後、左手に兼六園の石垣が続く緩やかな上り坂です。右手には金沢城公園の石川門が見え、歴史的な景観の中を走ります。",
+        "latitude": 36.571877002716064,
+        "longitude": 136.6642785910517,
+        "elevation": 12.600000381469727,
+        "elevation_change": -4.4,
+        "aid": [
+          "醤油の里 かすてら",
+          "ほうじ茶 万頭",
+          "ふくさ",
+          "きんつば"
+        ]
+      },
+      {
+        "distance_km": 20.0,
+        "description": "広坂通りを南下中。左手に金沢21世紀美術館、右手にしいのき迎賓館が見える市街地中心部です。緩やかな下り坂から平坦になる区間です。",
+        "latitude": 36.57580836676061,
+        "longitude": 136.667297501117,
+        "elevation": 12.0,
+        "elevation_change": -0.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 20.5,
+        "description": "広坂通りを金沢21世紀美術館の南側で緩やかに上る区間です。左手に美術館、右手に金沢城公園の石垣が見え、歴史と現代が融合した景観が特徴です。",
+        "latitude": 36.57943110913038,
+        "longitude": 136.67038640007377,
+        "elevation": 13.600000381469727,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 21.0,
+        "description": "金沢駅東広場を通過し、鼓門を背に駅前通りを南下。左手にホテル日航金沢、右手に金沢フォーラスが見える賑やかな緩やかな下り坂です。",
+        "latitude": 36.58350898884237,
+        "longitude": 136.6727640107274,
+        "elevation": 13.800000190734863,
+        "elevation_change": 0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 21.5,
+        "description": "金沢駅東広場を過ぎ、左手に北陸鉄道浅野川線の線路を見ながら北上する平坦な直線区間です。右手にはオフィスビルが並び、浅野川を渡る手前となります。",
+        "latitude": 36.587479915469885,
+        "longitude": 136.6753753926605,
+        "elevation": 12.199999809265137,
+        "elevation_change": -1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 22.0,
+        "description": "金沢大学角間キャンパス内を走行中。長い上り坂の終盤で、緑豊かな構内が広がります。ここを過ぎれば下り基調となり、体力的にも精神的にも踏ん張りどころです。",
+        "latitude": 36.591629376634955,
+        "longitude": 136.67728713713586,
+        "elevation": 9.199999809265137,
+        "elevation_change": -3.0,
+        "aid": []
+      },
+      {
+        "distance_km": 22.5,
+        "description": "金沢駅東口を過ぎ、武蔵ヶ辻へ向かう市街地の直線区間です。左手に金沢エムザなどの商業施設が並び、比較的平坦で走りやすい。まもなく賑やかな武蔵ヶ辻交差点が見えてきます。",
+        "latitude": 36.5959130320698,
+        "longitude": 136.6793447267264,
+        "elevation": 7.400000095367432,
+        "elevation_change": -1.8,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 23.0,
+        "description": "金沢大学角間キャンパス構内、総合教育棟付近。左手に大学施設、右手に緑豊かな風景が広がる緩やかなアップダウン区間です。",
+        "latitude": 36.59926503896713,
+        "longitude": 136.679026465863,
+        "elevation": 5.599999904632568,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 23.5,
+        "description": "香林坊を過ぎ、広坂交差点へ向かう緩やかな上り坂の途中です。左手に金沢市役所、右手にしいのき迎賓館が見え、兼六園の緑が間近に迫る歴史的な景観が広がります。",
+        "latitude": 36.60168749280274,
+        "longitude": 136.67455287650228,
+        "elevation": 5.0,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 24.0,
+        "description": "金沢大学角間キャンパスへ向かう上り坂の途中。左手に大学の緑豊かな森が広がり、ここから本格的な坂道が始まります。体力勝負の区間です。",
+        "latitude": 36.604393757879734,
+        "longitude": 136.67043040506542,
+        "elevation": 4.599999904632568,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 24.5,
+        "description": "広坂通りを北上。左手に金沢21世紀美術館、右手に兼六園の石垣が広がる景観です。兼六園下交差点が目前に迫り、この後左折します。緩やかな下り坂で走りやすい区間です。",
+        "latitude": 36.60769798792899,
+        "longitude": 136.66993101127446,
+        "elevation": 4.599999904632568,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 25.0,
+        "description": "金沢市役所としいのき迎賓館が左手に見える広坂交差点付近。百万石通りを北上し、市街地の中心で沿道からの応援が力になります。",
+        "latitude": 36.612065294757485,
+        "longitude": 136.67097263038158,
+        "elevation": 4.599999904632568,
+        "elevation_change": 0.0,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 25.5,
+        "description": "兼六園下交差点から広坂通りへ。左手に兼六園、右手に金沢21世紀美術館が広がる景観の良い区間です。緩やかな下り坂で、歴史と現代が融合した景色を楽しめます。",
+        "latitude": 36.61564336158335,
+        "longitude": 136.67281161993742,
+        "elevation": 2.799999952316284,
+        "elevation_change": -1.8,
+        "aid": []
+      },
+      {
+        "distance_km": 26.0,
+        "description": "金沢大学角間キャンパス構内を走る緩やかな上り坂の終盤です。緑豊かなキャンパス風景が広がり、この先は下り坂に転じます。",
+        "latitude": 36.6182519774884,
+        "longitude": 136.67143556289375,
+        "elevation": 4.199999809265137,
+        "elevation_change": 1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 26.5,
+        "description": "金沢駅西口を過ぎ、駅西けやき通りを北西へ進む平坦な直線区間です。左手に金沢市総合体育館が見え始め、沿道はオフィスビルが並びます。疲労が蓄積する中、ペース維持が鍵となります。",
+        "latitude": 36.61911875009537,
+        "longitude": 136.66595723479986,
+        "elevation": 1.7999999523162842,
+        "elevation_change": -2.4,
+        "aid": []
+      },
+      {
+        "distance_km": 27.0,
+        "description": "香林坊交差点手前、百万石通りを北上。左手に大和香林坊店、右手に香林坊アトリオなど商業施設が並び、多くの応援がランナーを後押しする市街地中心部です。",
+        "latitude": 36.619243724271655,
+        "longitude": 136.66031621396542,
+        "elevation": 1.7999999523162842,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 27.5,
+        "description": "金沢駅東広場を通過し、六枚交差点を過ぎた地点。この先、兼六園下交差点まで緩やかな上り坂が始まります。左手に金沢中央郵便局が見える市街地です。",
+        "latitude": 36.615596590563655,
+        "longitude": 136.65917770005763,
+        "elevation": 2.799999952316284,
+        "elevation_change": 1.0,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 28.0,
+        "description": "広坂通りを兼六園下交差点へ向かう緩やかな上り坂です。左手にしいのき迎賓館、右手に金沢21世紀美術館が見え、歴史と現代アートが融合した景観が楽しめます。",
+        "latitude": 36.611009510234,
+        "longitude": 136.6593359503895,
+        "elevation": 4.0,
+        "elevation_change": 1.2,
+        "aid": []
+      },
+      {
+        "distance_km": 28.5,
+        "description": "寺町通りに入り、緩やかな上り坂が始まる地点です。左手には歴史ある寺院群が連なり、落ち着いた街並みが広がります。ここから後半の勝負所へ向かいます。",
+        "latitude": 36.60661010071635,
+        "longitude": 136.65940241888165,
+        "elevation": 4.599999904632568,
+        "elevation_change": 0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 29.0,
+        "description": "田上小学校を左手に見ながら緩やかな下り坂を進む住宅地です。25km以降のアップダウンが続くタフな区間を抜け、市街地へ向かう下り基調の始まりとなります。",
+        "latitude": 36.60603887401521,
+        "longitude": 136.65413238108158,
+        "elevation": 4.199999809265137,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 29.5,
+        "description": "左手にしいのき迎賓館、右手に兼六園の石垣を望む緩やかな上り坂です。歴史的な景観の中、兼六園下交差点へ向かいます。",
+        "latitude": 36.60488937981427,
+        "longitude": 136.6498234961182,
+        "elevation": 9.199999809265137,
+        "elevation_change": 5.0,
+        "aid": []
+      },
+      {
+        "distance_km": 30.0,
+        "description": "金沢駅東口を過ぎ、六枚交差点を越えた市街地。左手にホテルマイステイズ金沢キャッスル、右手に金沢駅西口方面の建物が見える平坦な直線。終盤へ向かう重要な地点です。",
+        "latitude": 36.600579069927335,
+        "longitude": 136.6492933407426,
+        "elevation": 8.800000190734863,
+        "elevation_change": -0.4,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 30.5,
+        "description": "金沢駅東広場を過ぎ、市街地の直線区間です。左手にホテル日航金沢、右手にANAクラウンプラザホテル金沢など高層ビルが立ち並び、応援も多い平坦な道が続きます。",
+        "latitude": 36.596308490261436,
+        "longitude": 136.64880861528218,
+        "elevation": 8.600000381469727,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 31.0,
+        "description": "広坂通りを南下。左手に歴史あるしいのき迎賓館が見え、右手に金沢21世紀美術館が近い地点です。緩やかな下り坂で、市街地の応援が力になります。",
+        "latitude": 36.59543224610388,
+        "longitude": 136.65346518158913,
+        "elevation": 7.199999809265137,
+        "elevation_change": -1.4,
+        "aid": []
+      },
+      {
+        "distance_km": 31.5,
+        "description": "31.5km地点 - 標高6.800000190734863m",
+        "latitude": 36.597337033599615,
+        "longitude": 136.6561428643763,
+        "elevation": 6.800000190734863,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 32.0,
+        "description": "金沢大学角間キャンパス内、緑豊かな風景の中を走る上り坂の途中です。左手に大学施設、右手に木々が見え、精神的な踏ん張りどころとなります。",
+        "latitude": 36.59439532086253,
+        "longitude": 136.6570424940437,
+        "elevation": 6.800000190734863,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 32.5,
+        "description": "犀川大橋を渡り終え、犀川大通りを南下する平坦な区間です。右手に犀川の景色が広がり、西茶屋街への分岐を過ぎたあたり。終盤の疲労が蓄積する地点です。",
+        "latitude": 36.59027771092951,
+        "longitude": 136.656128866598,
+        "elevation": 9.0,
+        "elevation_change": 2.2,
+        "aid": [
+          "金沢カレー"
+        ]
+      },
+      {
+        "distance_km": 33.0,
+        "description": "石川県庁前を通過する広々とした幹線道路の平坦な区間です。右手に県庁の建物が見え、終盤に向けてペースを維持しやすいでしょう。",
+        "latitude": 36.58791032619774,
+        "longitude": 136.65129317902029,
+        "elevation": 12.800000190734863,
+        "elevation_change": 3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 33.5,
+        "description": "33.5km地点は、兼六園下から石引通りを南下する緩やかな下り坂です。左手に石引商店街が続き、この後、石引広見交差点を左折し本多の森公園方面へ向かいます。",
+        "latitude": 36.584872640669346,
+        "longitude": 136.64852019399405,
+        "elevation": 9.399999618530273,
+        "elevation_change": -3.4,
+        "aid": []
+      },
+      {
+        "distance_km": 34.0,
+        "description": "兼六園下交差点へ向かう緩やかな上り坂。左手に金沢21世紀美術館、右手に兼六園の入口が見え始め、終盤の疲労がピークに達する踏ん張りどころです。",
+        "latitude": 36.5807581320405,
+        "longitude": 136.6467411350459,
+        "elevation": 11.0,
+        "elevation_change": 1.6,
+        "aid": []
+      },
+      {
+        "distance_km": 34.5,
+        "description": "広坂交差点を過ぎ、左手に金沢21世紀美術館、右手にしいのき迎賓館が見える緩やかな下り坂です。終盤の疲労を癒す景観が広がり、残り8kmを切ります。",
+        "latitude": 36.58072913065553,
+        "longitude": 136.6429222561419,
+        "elevation": 11.600000381469727,
+        "elevation_change": 0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 35.0,
+        "description": "香林坊からの緩やかな上り坂の途中。左手に金沢21世紀美術館、右手に金沢市役所が見える、終盤の正念場となる市街地コースです。",
+        "latitude": 36.58385113812983,
+        "longitude": 136.63870230317116,
+        "elevation": 10.0,
+        "elevation_change": -1.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 35.5,
+        "description": "石川県庁が左手に見える県庁通りを南東へ進む直線区間です。終盤の疲労がピークに達する地点ですが、ゴールまであと少しの踏ん張りどころです。",
+        "latitude": 36.58721940591931,
+        "longitude": 136.6351932194084,
+        "elevation": 9.600000381469727,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 36.0,
+        "description": "金沢駅東口から武蔵ヶ辻へ向かう市街地。左手に金沢エムザが見え、終盤の平坦な直線コースです。ラストスパートへの準備を。",
+        "latitude": 36.59059479832649,
+        "longitude": 136.63163007237017,
+        "elevation": 9.199999809265137,
+        "elevation_change": -0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 36.5,
+        "description": "広坂交差点を左折し、左手に金沢21世紀美術館、右手にしいのき迎賓館を見ながら緩やかな下り坂を進みます。ゴールまであと少し、ラストスパートの準備を。",
+        "latitude": 36.594093488529325,
+        "longitude": 136.62801688537002,
+        "elevation": 9.0,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 37.0,
+        "description": "石川県庁が左手に見える県庁通りを南下する、広々とした直線区間です。ゴールまで残り5kmを切り、精神的に踏ん張りどころですが、沿道の応援が力になります。",
+        "latitude": 36.59573097713292,
+        "longitude": 136.623714286834,
+        "elevation": 8.199999809265137,
+        "elevation_change": -0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 37.5,
+        "description": "石川県庁を過ぎ、県庁通りを南下する直線区間です。ゴールまで残り5kmを切り、精神的に最もきつい時期ですが、沿道の温かい応援がランナーを力強く後押しします。",
+        "latitude": 36.59571731463075,
+        "longitude": 136.61814032122493,
+        "elevation": 8.800000190734863,
+        "elevation_change": 0.6,
+        "aid": [
+          "水",
+          "スポーツドリンク"
+        ]
+      },
+      {
+        "distance_km": 38.0,
+        "description": "武蔵ヶ辻交差点を過ぎ、左手に近江町市場やめいてつエムザが見える市街地。ゴールまで残り4km、応援も増え、ラストスパートへの活力が湧く直線区間です。",
+        "latitude": 36.59602669067681,
+        "longitude": 136.61632287316024,
+        "elevation": 8.199999809265137,
+        "elevation_change": -0.6,
+        "aid": []
+      },
+      {
+        "distance_km": 38.5,
+        "description": "38.5km地点 - 標高9.199999809265137m",
+        "latitude": 36.593217914924026,
+        "longitude": 136.61885915324092,
+        "elevation": 9.199999809265137,
+        "elevation_change": 1.0,
+        "aid": []
+      },
+      {
+        "distance_km": 39.0,
+        "description": "広坂通りを東進し、左手に金沢21世紀美術館、右手に広坂緑地が見える地点。この先、兼六園下交差点から金沢城公園への緩やかな上り坂が始まる直前で、終盤の踏ん張りどころです。",
+        "latitude": 36.58981930464506,
+        "longitude": 136.61663006991148,
+        "elevation": 9.0,
+        "elevation_change": -0.2,
+        "aid": []
+      },
+      {
+        "distance_km": 39.5,
+        "description": "金沢市役所が左手に見える広坂通り。緩やかな下り坂から平坦になり、ゴールまで残り約2.7km。疲労困憊の中、沿道の声援が力になる踏ん張りどころです。",
+        "latitude": 36.58560731448233,
+        "longitude": 136.61526465788484,
+        "elevation": 9.800000190734863,
+        "elevation_change": 0.8,
+        "aid": []
+      },
+      {
+        "distance_km": 40.0,
+        "description": "ゴールまで残り2km。左手に広大な西部緑地公園、右手に住宅地が広がる直線路です。沿道の応援が力になる、最後の力を振り絞る区間です。",
+        "latitude": 36.58263450488448,
+        "longitude": 136.61275134421885,
+        "elevation": 10.399999618530273,
+        "elevation_change": 0.6,
+        "aid": [
+          "水",
+          "スポーツドリンク",
+          "スポンジ"
+        ]
+      },
+      {
+        "distance_km": 40.5,
+        "description": "金沢城公園の石川門と兼六園の桂坂口が向かい合う百間堀通りです。歴史的な景観が広がり、ゴールまで残りわずか1.7km。疲労困憊のランナーを美しい景色が鼓舞します。",
+        "latitude": 36.584574077278376,
+        "longitude": 136.6079774312675,
+        "elevation": 10.399999618530273,
+        "elevation_change": 0.0,
+        "aid": []
+      },
+      {
+        "distance_km": 41.0,
+        "description": "左手に金沢市役所、右手にしいのき迎賓館が見え始める広坂交差点手前。ゴールまで残り約1km、大通りを直進し、最後の力を振り絞る地点です。",
+        "latitude": 36.5805889852345,
+        "longitude": 136.60863582976162,
+        "elevation": 10.800000190734863,
+        "elevation_change": 0.4,
+        "aid": []
+      },
+      {
+        "distance_km": 41.5,
+        "description": "兼六園下交差点を左折し、左手に兼六園、右手に金沢城公園の石垣が続く区間です。緩やかな下り坂から平坦になり、ゴールまで残りわずか。最後の力を振り絞りましょう。",
+        "latitude": 36.57777157612145,
+        "longitude": 136.6070106625557,
+        "elevation": 15.199999809265137,
+        "elevation_change": 4.4,
+        "aid": []
+      },
+      {
+        "distance_km": 42.0,
+        "description": "広坂通りを北上し、左手に歴史あるしいのき迎賓館、右手に金沢市役所が見える地点。ゴールまであとわずか、最後の力を振り絞る直線区間です。",
+        "latitude": 36.577682392671704,
+        "longitude": 136.6017778404057,
+        "elevation": 11.399999618530273,
+        "elevation_change": -3.8,
+        "aid": []
+      },
+      {
+        "distance_km": 42.195,
+        "description": "石川県西部緑地公園陸上競技場のトラック内、フィニッシュゲートをくぐるゴール地点です。大歓声に包まれ、感動の瞬間を迎えます。左手には観客席が広がり、ランナーを称える拍手が響き渡ります。",
+        "latitude": 36.57667698338628,
+        "longitude": 136.6029420029372,
+        "elevation": 11.199999809265137,
+        "elevation_change": -0.2,
+        "aid": []
+      }
+    ]
+  }
+}

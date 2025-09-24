@@ -1,0 +1,20 @@
+{
+    "project_id": "future-run",
+    "location": "global",
+    "func_settings": {
+        "training_analysis": {
+            "model": "gemini-2.5-pro",
+            "temperature": 0,
+            "top_p": 0.5,
+            "seed": null,
+            "max_output_tokens": 8192
+        },
+        "important_points_analysis": {
+            "model": "gemini-2.5-pro",
+            "temperature": 0.2,
+            "top_p": 0.8,
+            "seed": null,
+            "max_output_tokens": 8192
+        }
+    }
+}

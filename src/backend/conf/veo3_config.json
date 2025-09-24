@@ -1,0 +1,23 @@
+{
+    "model_config": {
+        "model_id": "veo-3.0-fast-generate-001",
+        "parameters": {
+            "aspectRatio": "16:9",
+            "sampleCount": 1,
+            "durationSeconds": 4,
+            "personGeneration": "allow_all",
+            "addWatermark": true,
+            "includeRaiReason": true,
+            "generateAudio": true,
+            "resolution": "720p"
+        }
+    },
+    "api_config": {
+        "max_wait_time": 300,
+        "poll_interval": 10,
+        "retry_interval": 5
+    },
+    "parallel_config": {
+        "max_workers": 5
+    }
+}

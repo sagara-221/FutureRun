@@ -1,0 +1,21 @@
+以下の情報を統合して、ユーザーにとって最も重要な地点を5箇所選定し、各地点での具体的な走行アドバイスを生成してください。
+
+【大会情報】
+大会ID: {race_id}
+大会名: {race_name}
+開催日: {race_date}
+スタート時刻: {start_time}
+
+【ユーザー個人データ】
+目標完走時間: {target_finish_time}
+過去のレース経験: {race_experience}
+ユーザーが知りたいこと: {video_purpose}
+
+【ユーザーのトレーニングデータ解析結果】
+{training_analysis_result}
+
+【コース情報】
+{course_data}
+
+【気象情報】
+{weather_data}
